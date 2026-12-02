@@ -94,7 +94,11 @@ def compile_profile(profile):
         "job description (e.g. \"sql\",\"figma\",\"roadmap\",\"discovery\").\n"
         '  "domains": 10-20 industry/domain keywords they have exposure to or want '
         "(e.g. \"ai\",\"fintech\",\"proptech\",\"b2b\").\n"
-        '  "years": integer approximate years of professional experience.\n\n'
+        '  "years": integer approximate years of professional experience.\n'
+        '  "background": a plain-prose string, 80-150 words, that a recruiter would '
+        "use to screen this person: roles held and for how long, years of hands-on "
+        "PRODUCT experience specifically, what they actually shipped, domains, technical "
+        "depth, and the notable gaps (what they have NOT done). Factual, not flattering.\n\n"
         f"Roles wanted: {profile.get('roles','')}\n"
         f"Company / startup types wanted: {profile.get('startup_types','')}\n"
         f"Company size preference: {profile.get('company_size','any')}\n"
@@ -128,6 +132,8 @@ def compile_profile(profile):
         "skills": [s.lower() for s in ai.get("skills", [])],
         "domains": [d.lower() for d in ai.get("domains", [])],
         "years": int(profile.get("years_experience") or ai.get("years") or 3),
+        # Read by digest/fit.py, which judges each posting's requirements against it.
+        "background": str(ai.get("background") or "").strip(),
         "location_keywords": [l.lower() for l in profile.get("locations", [])],
         "remote_ok": bool(profile.get("remote_ok", False)),
         "prefer_larger": size == "large",

@@ -317,7 +317,7 @@ def _apply_profile():
         print(f"[profile] could not read profile.compiled.json ({e}) — using "
               f"the built-in filters. Run: python setup_profile.py")
         return
-    for k in ("target_titles", "skills", "domains", "years"):
+    for k in ("target_titles", "skills", "domains", "years", "background"):
         if p.get(k):
             RESUME[k] = p[k]
     if p.get("location_keywords") is not None:

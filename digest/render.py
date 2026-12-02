@@ -191,9 +191,20 @@ def card(item, dim=False):
     about = "" if item.get("lead") else company_blurb(item.get("company"), item.get("content"))
     about_row = (f"<div style=\"font-family:{FONT};margin:11px 0 0;font-size:13px;"
                  f"line-height:20px;color:{INK2}\">{esc(about)}</div>") if about else ""
-    fit = fit_sentence(item)
-    fit_row = (f"<div style=\"font-family:{FONT};margin:11px 0 0;font-size:13px;"
-               f"line-height:20px;color:{INK}\">{fit}</div>") if fit else ""
+    # The model's read of the requirements against your background, when it ran:
+    # your strongest match, then the biggest thing you'd be missing. Without it,
+    # the keyword line ("asks for ...") as before.
+    verdict = item.get("fit") or {}
+    line = (f"<div style=\"font-family:{FONT};margin:6px 0 0;font-size:13px;"
+            f"line-height:20px;color:{{}}\">{{}}</div>")
+    if verdict:
+        fit_row = ((line.format(INK, "✓ " + esc(verdict["match"]))
+                    if verdict.get("match") else "")
+                   + (line.format(TONES["warn"][0], "Missing: " + esc(verdict["missing"]))
+                      if verdict.get("missing") else ""))
+    else:
+        fit = fit_sentence(item)
+        fit_row = line.format(INK, fit) if fit else ""
 
     comp = esc(pretty_company(item.get("company"))) or "\u2014"
     # Pay sits with the company name, where you look first, not in the chip row.
@@ -316,7 +327,7 @@ def discovery_banner():
             f"{msg} \u00b7 watching {total} boards</div>")
 
 
-def build_html(items, title="Companies digest", banner=""):
+def build_html(items, title="Companies digest", banner="", hidden=0, fit_error=""):
     header = (
         f"<div style=\"font-family:{FONT}\">"
         f"<div style=\"font-size:26px;font-weight:600;color:{INK};letter-spacing:-.02em\">"
@@ -342,7 +353,10 @@ def build_html(items, title="Companies digest", banner=""):
     rest = [i for i in items if i["q"] < BEST_MATCH_MIN]
     summary = (f"{len(items)} new posting{'' if len(items) == 1 else 's'}"
                + (f" \u00b7 {len(best)} strong match{'' if len(best) == 1 else 'es'}"
-                  if best else ""))
+                  if best else "")
+               + (f" \u00b7 {hidden} hidden as not a fit" if hidden else "")
+               + (f" \u00b7 fit check skipped ({html.escape(fit_error)})"
+                  if fit_error else ""))
     header += (f"<div style=\"font-family:{FONT};margin:9px 0 0;font-size:13px;"
                f"color:{INK2}\">{summary}</div>")
     return _shell(

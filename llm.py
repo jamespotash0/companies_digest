@@ -51,9 +51,14 @@ def _post(url, body, headers, timeout):
         return json.loads(r.read().decode("utf-8", "replace"))
 
 
-def _anthropic(prompt, max_tokens, web_search, max_uses, timeout, model):
+def _anthropic(prompt, max_tokens, web_search, max_uses, timeout, model, effort=None):
     body = {"model": model or ANTHROPIC_MODEL, "max_tokens": max_tokens,
             "messages": [{"role": "user", "content": prompt}]}
+    if effort:
+        # How hard current models think before answering. Thinking spends
+        # max_tokens first, so a low cap with no effort set can end the turn
+        # before any answer text exists.
+        body["output_config"] = {"effort": effort}
     if web_search:
         body["tools"] = [{"type": "web_search_20250305", "name": "web_search",
                           "max_uses": max_uses}]
@@ -89,7 +94,7 @@ def _openai(prompt, max_tokens, web_search, max_uses, timeout, model):
 
 
 def research(prompt, max_tokens=800, web_search=True, max_uses=3, timeout=90,
-             model=None):
+             model=None, effort=None):
     """Ask the configured provider, return its final text ("" if unconfigured).
 
     Raises whatever the HTTP call raises — callers here already treat a failed
@@ -98,7 +103,7 @@ def research(prompt, max_tokens=800, web_search=True, max_uses=3, timeout=90,
     """
     p = provider()
     if p == "anthropic":
-        return _anthropic(prompt, max_tokens, web_search, max_uses, timeout, model)
+        return _anthropic(prompt, max_tokens, web_search, max_uses, timeout, model, effort)
     if p == "openai":
         return _openai(prompt, max_tokens, web_search, max_uses, timeout, model)
     return ""

@@ -41,6 +41,7 @@ from digest.boards import (
     fetch_workday,
 )
 from digest.filters import screen_facts, title_is_target
+from digest.fit import apply_fit
 from digest.location import BEST_MATCH_MIN, location_tier, work_mode
 from digest.mailer import send_email, subject_for
 from digest.render import build_html, discovery_banner
@@ -317,7 +318,14 @@ def main():
           f"from a pool of {len(deduped)}")
     picked = best + rest
 
-    for j in picked:
+    # Requirements vs your background, judged by a model on exactly what is
+    # headed for the email. "partial" drops below Best matches, "no" is hidden.
+    # The stable re-sort keeps the earlier tiebreaks among equal scores.
+    picked, unfit, fit_error = apply_fit(picked, BEST_MATCH_MIN - 1)
+    picked.sort(key=lambda x: x["q"], reverse=True)
+
+    # Hidden ones are marked seen too: judged once, never paid for again.
+    for j in picked + unfit:
         seen[j["_id"]] = now_ts
     save_seen(seen)
 
@@ -354,7 +362,8 @@ def main():
         send_email(build_html(grok, title="Hiring posts from X"),
                    subject=subject_for(SUBJECT_X), thread="x")
     if picked or SEND_WHEN_EMPTY:
-        send_email(build_html(picked, banner=discovery_banner()))
+        send_email(build_html(picked, banner=discovery_banner(),
+                              hidden=len(unfit), fit_error=fit_error))
     elif grok:
         print("[info] only X/Grok leads this run — nothing for the main digest")
     else:

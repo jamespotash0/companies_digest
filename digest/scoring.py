@@ -132,7 +132,10 @@ def requirements_block(content):
 # Gap between the stated bar and your years -> what the role is worth. Beyond a
 # four-year gap it hits the floor: "8+ years" against three is not a long shot,
 # it is a different job, and the score should read as such.
-STRETCH_CURVE = [(0, 1.00), (1, 0.85), (2, 0.60), (3, 0.32), (4, 0.12)]
+# Tightened 2026-12: "one year over barely costs" let every 3+ year role read as
+# a strong fit at 2 years of real product experience. One year short now costs
+# 40% of the experience score, so such a role tops out at "Worth a look".
+STRETCH_CURVE = [(0, 1.00), (1, 0.60), (2, 0.30), (3, 0.12), (4, 0.04)]
 STRETCH_FLOOR = 0.02
 
 
