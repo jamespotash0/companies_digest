@@ -4090,7 +4090,12 @@
     "astrocade",
     "hercules",
     "worldmechanics",
-    "karta"
+    "karta",
+    "arbor",
+    "true-talent-solutions-partners",
+    "alternativepayments",
+    "valkai",
+    "ascertain"
   ],
   "checked": [
     "alloy",
@@ -6492,7 +6497,26 @@
     "hercules",
     "seattle startup",
     "founder who sold fig to amazon",
-    "straddle"
+    "straddle",
+    "fractal ai",
+    "true talent solutions partners",
+    "thinking machines",
+    "runway ml",
+    "alternative payments",
+    "taskade",
+    "valkai",
+    "perfectly",
+    "standout",
+    "marklo",
+    "lunos",
+    "unpak",
+    "cordel",
+    "lydia labs",
+    "ode",
+    "ascertain",
+    "rive",
+    "rematiq",
+    "oolka"
   ],
   "workable": [
     "oxford-quantum-circuits-8",
@@ -6749,7 +6773,8 @@
     "planar-systems",
     "financeit",
     "cbc-usa-ammunition",
-    "petro-towery-inc"
+    "petro-towery-inc",
+    "dreamdata"
   ],
   "smartrecruiters": [
     "Canva",
@@ -7115,7 +7140,9 @@
     "vividly",
     "careers-at-disco",
     "rsa-security",
-    "fareon"
+    "fareon",
+    "cadre-hospice",
+    "terradot-careers"
   ],
   "sizes": {
     "jumpcloud": 600,
@@ -7199,7 +7226,7 @@
     "gabi": 120,
     "patreon": 3000,
     "jyve": 600,
-    "funnel": 600,
+    "funnel": 120,
     "juvo": 120,
     "artera": 120,
     "well health": 5,
@@ -7308,7 +7335,7 @@
     "whistic": 120,
     "transfr": 600,
     "filevine": 600,
-    "ballertv": 5,
+    "ballertv": 600,
     "podium": 3000,
     "limble cmms": 120,
     "flagler health": 120,
@@ -7414,7 +7441,7 @@
     "mindbridge ai": 600,
     "stay22": 120,
     "algolux": 25,
-    "clutch canada": 600,
+    "clutch canada": 120,
     "insight engines": 5,
     "mejuri": 600,
     "quotemachine": 25,
@@ -7463,7 +7490,7 @@
     "acorns": 600,
     "frank & oak": 600,
     "static media": 25,
-    "flip": 120,
+    "flip": 600,
     "nativo": 120,
     "merit beauty": 120,
     "marfeel": 120,
@@ -7693,7 +7720,7 @@
     "propel": 120,
     "cgap": 600,
     "m2p fintech": 3000,
-    "fairmoney": 600,
+    "fairmoney": 3000,
     "better than cash": 25,
     "pula advisors": 600,
     "swiftly": 120,
@@ -7705,7 +7732,7 @@
     "turing": 3000,
     "catena clearing": 25,
     "unit21": 120,
-    "vanta": 600,
+    "vanta": 3000,
     "siteline": 25,
     "regie": 120,
     "transcend": 120,
@@ -8156,7 +8183,7 @@
     "finn": 600,
     "sennder": 3000,
     "rvvup": 25,
-    "holidu": 25,
+    "holidu": 600,
     "sanity group": 120,
     "augury": 600,
     "cymulate": 600,
@@ -8354,7 +8381,7 @@
     "ubitricity": 120,
     "agile space": 120,
     "good buy gear": 25,
-    "pepper": 120,
+    "pepper": 600,
     "thinking machines lab": 120,
     "rasa": 120,
     "vizcom": 120,
@@ -8480,7 +8507,7 @@
     "stripe": 15000,
     "intuit": 15000,
     "look who\u2019s charging": 5,
-    "adyen": 15000,
+    "adyen": 3000,
     "unleash live": 25,
     "acretrader": 25,
     "placements.io": 120,
@@ -8528,7 +8555,7 @@
     "skinny dipped almonds": 25,
     "the farmer's dog": 600,
     "poppi": 600,
-    "whoop": 3000,
+    "whoop": 600,
     "beekeeper's naturals": 120,
     "homebase": 3000,
     "lucidum": 25,
@@ -8627,7 +8654,7 @@
     "circle medical": 600,
     "revolution foods": 600,
     "cerulean": 120,
-    "ramp": 3000,
+    "ramp": 120,
     "caper": 120,
     "commure": 3000,
     "matterport": 600,
@@ -8971,7 +8998,7 @@
     "stenon": 25,
     "aviso": 600,
     "lumos": 120,
-    "nearpod": 120,
+    "nearpod": 600,
     "bold penguin": 600,
     "central ohio transit authority": 600,
     "hyland": 3000,
@@ -9652,7 +9679,7 @@
     "finary": 120,
     "cylib": 120,
     "gostudent": 3000,
-    "mimic": 120,
+    "mimic": 25,
     "deblock": 120,
     "teampay": 25,
     "gumgum": 600,
@@ -9660,7 +9687,7 @@
     "fama": 120,
     "j.p. morgan": 15000,
     "union pacific railroad": 15000,
-    "astro mechanica": 5,
+    "astro mechanica": 25,
     "dispel": 120,
     "skydio": 600,
     "ironscales": 120,
@@ -9969,7 +9996,7 @@
     "william peace university, raleigh": 600,
     "thegifted arts": 5,
     "bank of america": 15000,
-    "jukebox health": 25,
+    "jukebox health": 120,
     "valerie health": 5,
     "hammerhead": 25,
     "1mind": 25,
@@ -10680,7 +10707,7 @@
     "magnolia": 25,
     "tech:nyc": 25,
     "peloton": 3000,
-    "snap": 15000,
+    "snap": 3000,
     "citi": 15000,
     "instride health": 600,
     "art by city": 5,
@@ -11054,7 +11081,7 @@
     "shoppers drug mart": 15000,
     "compugen": 3000,
     "british columbia institute of technology": 3000,
-    "interac": 600,
+    "interac": 3000,
     "bell": 15000,
     "optimizers": 120,
     "relive": 120,
@@ -11993,7 +12020,7 @@
     "flatpay": 600,
     "immutable": 120,
     "stockgro": 120,
-    "verisoul": 5,
+    "verisoul": 25,
     "inworld ai": 120,
     "new tales": 5,
     "the believer company": 120,
@@ -13230,7 +13257,7 @@
     "courier health": 120,
     "letsgetchecked": 600,
     "yousician": 120,
-    "coverdash": 25,
+    "coverdash": 120,
     "qbdvision": 25,
     "asha health": 5,
     "z\u00f3calo health": 25,
@@ -13318,7 +13345,7 @@
     "uplight": 600,
     "haply": 25,
     "terra": 25,
-    "odyssey": 25,
+    "odyssey": 120,
     "carnegie learning": 600,
     "scientific learning corporation": 600,
     "college board": 15000,
@@ -13682,7 +13709,7 @@
     "trexity": 25,
     "knak": 120,
     "twin paradox labs": 5,
-    "unilever": 600,
+    "unilever": 15000,
     "genesy ai": 25,
     "balbix": 120,
     "sofidel s.p.a.": 3000,
@@ -14739,7 +14766,7 @@
     "blockstream": 120,
     "liberty in north korea": 120,
     "blockit": 120,
-    "route": 120,
+    "route": 3000,
     "wirewheel.io": 5,
     "getquin": 25,
     "qumulo": 600,
@@ -15366,7 +15393,7 @@
     "ibanfirst": 600,
     "redlore": 25,
     "energycap, llc": 120,
-    "armstrong bank": 120,
+    "armstrong bank": 600,
     "salt ai": 25,
     "beamery": 600,
     "duna": 25,
@@ -16572,7 +16599,7 @@
     "cerby": 120,
     "useriq": 5,
     "booz allen hamilton": 15000,
-    "lanzatech": 600,
+    "lanzatech": 120,
     "talus renewables": 25,
     "apicbase": 25,
     "poseidon aerospace": 5,
@@ -18635,7 +18662,7 @@
     "rock rabbit": 25,
     "chuck": 25,
     "centro community partners": 25,
-    "equalai": 5,
+    "equalai": 25,
     "80,000 hours": 25,
     "open law library": 5,
     "aura group": 120,
@@ -19213,225 +19240,257 @@
     "simplyinsured": 25,
     "pyramp": 5,
     "technosoft automotive | yana automotive solution": 120,
-    "crowdcube": 120
+    "crowdcube": 120,
+    "bluemind foundation": 25,
+    "mega": 120,
+    "academy for jewish religion": 25,
+    "faith technologies, inc.": 3000,
+    "powerus": 120,
+    "birdsview": 25,
+    "cotality": 15000,
+    "bonterra": 3000,
+    "lunewave": 25,
+    "terradot": 120,
+    "argentum": 5,
+    "braincheck": 25,
+    "chainflip": 25,
+    "arbor": 25,
+    "nucleo (yc f25)": 5,
+    "keydb": 5,
+    "acciojob": 600,
+    "m13": 120,
+    "brekland": 5,
+    "circles northwest arkansas": 25,
+    "the society library": 5,
+    "x15ventures": 120,
+    "clear dynamics": 120,
+    "aislelabs": 25,
+    "staer": 5,
+    "mykor": 25,
+    "smithfield foods": 15000,
+    "toyota tsusho america": 3000,
+    "university of the cumberlands": 3000,
+    "insurance office of america": 3000,
+    "kemper corporation": 15000,
+    "arnold worldwide": 600,
+    "outfront media inc.": 3000,
+    "prevu3d": 120,
+    "cadre hospice": 25,
+    "air products and chemicals": 15000,
+    "groove quantum": 5,
+    "notonthehighstreet": 120,
+    "laticrete international": 600,
+    "mapistry": 25,
+    "silgan closures": 600,
+    "faume": 25,
+    "rayon": 25,
+    "stacksync": 5,
+    "dreamdata": 120,
+    "synthesized": 25
   },
   "pending": {
-    "together": {
-      "name": "Together",
-      "domain": "together.ai",
-      "first_seen": "2026-10-11",
-      "tries": 11,
-      "last_try": "2026-12-10"
-    },
     "voyager": {
       "name": "Voyager",
       "domain": "voyager.ai",
       "first_seen": "2026-10-11",
-      "tries": 7,
-      "last_try": "2026-12-10"
-    },
-    "twelvelabs": {
-      "name": "TwelveLabs",
-      "domain": "twelvelabs.io",
-      "first_seen": "2026-10-11",
-      "tries": 11,
-      "last_try": "2026-12-10"
+      "tries": 9,
+      "last_try": "2026-12-11"
     },
     "vcluster labs": {
       "name": "vCluster Labs",
       "domain": "vcluster.dev",
       "first_seen": "2026-10-12",
-      "tries": 6,
-      "last_try": "2026-12-10"
+      "tries": 8,
+      "last_try": "2026-12-11"
     },
     "willow education": {
       "name": "Willow Education",
       "domain": "willowed.org",
       "first_seen": "2026-10-12",
-      "tries": 6,
-      "last_try": "2026-12-10"
+      "tries": 8,
+      "last_try": "2026-12-11"
     },
     "humand": {
       "name": "Humand",
       "domain": "humand.co",
       "first_seen": "2026-10-12",
-      "tries": 7,
-      "last_try": "2026-12-10"
+      "tries": 9,
+      "last_try": "2026-12-11"
     },
     "linq": {
       "name": "Linq",
       "domain": "linq.ai",
       "first_seen": "2026-10-12",
-      "tries": 6,
-      "last_try": "2026-12-10"
+      "tries": 8,
+      "last_try": "2026-12-11"
     },
     "harper": {
       "name": "Harper",
       "domain": "",
       "first_seen": "2026-10-12",
-      "tries": 7,
-      "last_try": "2026-12-10"
+      "tries": 9,
+      "last_try": "2026-12-11"
     },
     "outerlimit": {
       "name": "OuterLimit",
       "domain": "",
       "first_seen": "2026-10-12",
-      "tries": 6,
-      "last_try": "2026-12-10"
+      "tries": 8,
+      "last_try": "2026-12-11"
     },
     "e-commerce ai startup loops": {
       "name": "E-commerce AI startup Loops",
       "domain": "",
       "first_seen": "2026-10-12",
-      "tries": 7,
-      "last_try": "2026-12-10"
+      "tries": 9,
+      "last_try": "2026-12-11"
     },
     "visorway": {
       "name": "Visorway",
       "domain": "visorway.ai",
       "first_seen": "2026-10-12",
-      "tries": 6,
-      "last_try": "2026-12-10"
+      "tries": 8,
+      "last_try": "2026-12-11"
     },
     "credfix": {
       "name": "Credfix",
       "domain": "credfix.app",
       "first_seen": "2026-10-12",
-      "tries": 7,
-      "last_try": "2026-12-10"
+      "tries": 9,
+      "last_try": "2026-12-11"
     },
     "gudea": {
       "name": "GUDEA",
       "domain": "gudea.ai",
       "first_seen": "2026-10-12",
-      "tries": 7,
-      "last_try": "2026-12-10"
+      "tries": 9,
+      "last_try": "2026-12-11"
     },
     "verso": {
       "name": "Verso",
       "domain": "askverso.ai",
       "first_seen": "2026-10-12",
-      "tries": 6,
-      "last_try": "2026-12-10"
+      "tries": 8,
+      "last_try": "2026-12-11"
     },
     "techcrunch disrupt 2026 starts tomorrow: your final chance t": {
       "name": "TechCrunch Disrupt 2026 starts tomorrow: Your final chance t",
       "domain": "",
       "first_seen": "2026-10-12",
-      "tries": 6,
-      "last_try": "2026-12-10"
+      "tries": 8,
+      "last_try": "2026-12-11"
     },
     "pittsburgh startups": {
       "name": "Pittsburgh startups",
       "domain": "",
       "first_seen": "2026-10-12",
-      "tries": 6,
-      "last_try": "2026-12-10"
+      "tries": 8,
+      "last_try": "2026-12-11"
     },
     "plastic labs": {
       "name": "Plastic Labs",
       "domain": "plasticlabs.ai",
       "first_seen": "2026-10-13",
-      "tries": 5,
-      "last_try": "2026-12-10"
+      "tries": 7,
+      "last_try": "2026-12-11"
     },
     "asha health": {
       "name": "Asha Health",
       "domain": "",
       "first_seen": "2026-10-13",
-      "tries": 6,
-      "last_try": "2026-12-10"
+      "tries": 8,
+      "last_try": "2026-12-11"
     },
     "morphoai": {
       "name": "MorphoAI",
       "domain": "",
       "first_seen": "2026-10-13",
-      "tries": 5,
-      "last_try": "2026-12-10"
+      "tries": 7,
+      "last_try": "2026-12-11"
     },
     "wintermeyer ventures": {
       "name": "Wintermeyer Ventures",
       "domain": "",
       "first_seen": "2026-10-13",
-      "tries": 4,
-      "last_try": "2026-12-10"
+      "tries": 6,
+      "last_try": "2026-12-11"
     },
     "bilt rewards": {
       "name": "Bilt Rewards",
       "domain": "",
       "first_seen": "2026-10-13",
-      "tries": 6,
-      "last_try": "2026-12-10"
+      "tries": 8,
+      "last_try": "2026-12-11"
     },
     "masterworks": {
       "name": "Masterworks",
       "domain": "masterworks.com",
       "first_seen": "2026-10-13",
-      "tries": 5,
-      "last_try": "2026-12-10"
+      "tries": 7,
+      "last_try": "2026-12-11"
     },
     "loops": {
       "name": "Loops",
       "domain": "loopsai.com",
       "first_seen": "2026-10-13",
-      "tries": 6,
-      "last_try": "2026-12-10"
+      "tries": 8,
+      "last_try": "2026-12-11"
     },
     "ai agent platform drylab ai": {
       "name": "AI agent platform Drylab AI",
       "domain": "thedrylab.com",
       "first_seen": "2026-10-13",
-      "tries": 6,
-      "last_try": "2026-12-10"
+      "tries": 8,
+      "last_try": "2026-12-11"
     },
     "tencent moves to raise $5 billion in bonds to fund its ai bu": {
       "name": "Tencent moves to raise $5 billion in bonds to fund its AI bu",
       "domain": "",
       "first_seen": "2026-10-13",
-      "tries": 4,
-      "last_try": "2026-12-10"
+      "tries": 6,
+      "last_try": "2026-12-11"
     },
     "explaining series a": {
       "name": "Explaining Series A",
       "domain": "",
       "first_seen": "2026-10-13",
-      "tries": 6,
-      "last_try": "2026-12-10"
+      "tries": 8,
+      "last_try": "2026-12-11"
     },
     "pluto security": {
       "name": "Pluto Security",
       "domain": "",
       "first_seen": "2026-10-13",
-      "tries": 5,
-      "last_try": "2026-12-10"
+      "tries": 7,
+      "last_try": "2026-12-11"
     },
     "this y combinator startup": {
       "name": "This Y Combinator startup",
       "domain": "",
       "first_seen": "2026-10-13",
-      "tries": 4,
-      "last_try": "2026-12-10"
+      "tries": 6,
+      "last_try": "2026-12-11"
     },
     "vietnamese-founded drylab": {
       "name": "Vietnamese-founded Drylab",
       "domain": "",
       "first_seen": "2026-10-13",
-      "tries": 4,
-      "last_try": "2026-12-10"
+      "tries": 6,
+      "last_try": "2026-12-11"
     },
     "actively": {
       "name": "Actively",
       "domain": "activelyapp.com",
       "first_seen": "2026-10-14",
-      "tries": 4,
-      "last_try": "2026-12-10"
+      "tries": 6,
+      "last_try": "2026-12-11"
     },
     "hinge": {
       "name": "Hinge",
       "domain": "hinge.co",
       "first_seen": "2026-10-14",
-      "tries": 2,
-      "last_try": "2026-12-10"
+      "tries": 4,
+      "last_try": "2026-12-11"
     },
     "robin ai": {
       "name": "Robin AI",
@@ -19455,7 +19514,8 @@
       "name": "Petfolk",
       "domain": "petfolk.com",
       "first_seen": "2026-10-14",
-      "tries": 1
+      "tries": 2,
+      "last_try": "2026-12-11"
     },
     "silicon data": {
       "name": "Silicon Data",
@@ -19485,14 +19545,15 @@
       "name": "BoomerangHR",
       "domain": "boomeranghr.com",
       "first_seen": "2026-10-14",
-      "tries": 4,
-      "last_try": "2026-12-10"
+      "tries": 6,
+      "last_try": "2026-12-11"
     },
     "model ml": {
       "name": "Model ML",
       "domain": "modelml.com",
       "first_seen": "2026-10-14",
-      "tries": 1
+      "tries": 3,
+      "last_try": "2026-12-11"
     },
     "rightway healthcare": {
       "name": "Rightway Healthcare",
@@ -19504,15 +19565,15 @@
       "name": "Hotel OS startup AZOO",
       "domain": "wasimil.com",
       "first_seen": "2026-10-14",
-      "tries": 2,
-      "last_try": "2026-12-10"
+      "tries": 4,
+      "last_try": "2026-12-11"
     },
     "chatbim startup acimus": {
       "name": "ChatBIM startup ACIMUS",
       "domain": "acimus.com",
       "first_seen": "2026-10-14",
-      "tries": 3,
-      "last_try": "2026-12-10"
+      "tries": 5,
+      "last_try": "2026-12-11"
     },
     "revrag ai": {
       "name": "Revrag AI",
@@ -19524,15 +19585,15 @@
       "name": "Ex-Qualcomm exec's AI chip startup Axionic",
       "domain": "",
       "first_seen": "2026-10-14",
-      "tries": 2,
-      "last_try": "2026-12-10"
+      "tries": 4,
+      "last_try": "2026-12-11"
     },
     "ai travel clearance startup intellivisa": {
       "name": "AI travel clearance startup Intellivisa",
       "domain": "intellivisa.ai",
       "first_seen": "2026-10-14",
-      "tries": 4,
-      "last_try": "2026-12-10"
+      "tries": 6,
+      "last_try": "2026-12-11"
     },
     "what is hadrian? how an offensive cyber startup": {
       "name": "What is Hadrian? How an Offensive Cyber Startup",
@@ -19544,27 +19605,29 @@
       "name": "Evos",
       "domain": "",
       "first_seen": "2026-10-14",
-      "tries": 3,
-      "last_try": "2026-12-10"
+      "tries": 5,
+      "last_try": "2026-12-11"
     },
     "olsaro": {
       "name": "OlsAro",
       "domain": "",
       "first_seen": "2026-10-14",
-      "tries": 1
+      "tries": 2,
+      "last_try": "2026-12-11"
     },
     "healthtech startup confido health": {
       "name": "Healthtech startup Confido Health",
       "domain": "",
       "first_seen": "2026-10-14",
-      "tries": 2,
-      "last_try": "2026-12-10"
+      "tries": 4,
+      "last_try": "2026-12-11"
     },
     "nigerian e-mobility startup max": {
       "name": "Nigerian E-Mobility Startup MAX",
       "domain": "",
       "first_seen": "2026-10-14",
-      "tries": 1
+      "tries": 3,
+      "last_try": "2026-12-11"
     },
     "usv": {
       "name": "USV",
@@ -23968,6 +24031,84 @@
       "name": "Straddle",
       "domain": "",
       "first_seen": "2026-12-10",
+      "tries": 1
+    },
+    "fractal ai": {
+      "name": "Fractal AI",
+      "domain": "",
+      "first_seen": "2026-12-11",
+      "tries": 1
+    },
+    "taskade": {
+      "name": "Taskade",
+      "domain": "taskade.com",
+      "first_seen": "2026-12-11",
+      "tries": 1
+    },
+    "perfectly": {
+      "name": "Perfectly",
+      "domain": "perfectly.so",
+      "first_seen": "2026-12-11",
+      "tries": 1
+    },
+    "standout": {
+      "name": "Standout",
+      "domain": "standout.work",
+      "first_seen": "2026-12-11",
+      "tries": 1
+    },
+    "marklo": {
+      "name": "Marklo",
+      "domain": "",
+      "first_seen": "2026-12-11",
+      "tries": 1
+    },
+    "lunos": {
+      "name": "Lunos",
+      "domain": "",
+      "first_seen": "2026-12-11",
+      "tries": 1
+    },
+    "unpak": {
+      "name": "Unpak",
+      "domain": "",
+      "first_seen": "2026-12-11",
+      "tries": 1
+    },
+    "cordel": {
+      "name": "Cordel",
+      "domain": "",
+      "first_seen": "2026-12-11",
+      "tries": 1
+    },
+    "lydia labs": {
+      "name": "Lydia Labs",
+      "domain": "lydianlabs.com",
+      "first_seen": "2026-12-11",
+      "tries": 1
+    },
+    "ode": {
+      "name": "Ode",
+      "domain": "ode.ai",
+      "first_seen": "2026-12-11",
+      "tries": 1
+    },
+    "rive": {
+      "name": "Rive",
+      "domain": "rive.app",
+      "first_seen": "2026-12-11",
+      "tries": 1
+    },
+    "rematiq": {
+      "name": "REMATIQ",
+      "domain": "rematiq.com",
+      "first_seen": "2026-12-11",
+      "tries": 1
+    },
+    "oolka": {
+      "name": "Oolka",
+      "domain": "oolka.in",
+      "first_seen": "2026-12-11",
       "tries": 1
     }
   },
@@ -31717,16 +31858,16 @@
       "name": "Burger Index",
       "round": "Seed",
       "amount": "$4M",
-      "date": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMXZLdEJVbXFRWGc5LUIxclRYZU91UTZ4eGJvRnl1Z1FEZ3hfZEZoWkFaUkNuWHF0NGM0bzNFYU5GcWVubE5GamxHc2dReEZTNGViT2ZOWFVQaDhmX2xBSXZ2LWduT0hXSG9ya1ZjZXd3RnhQcDlfWXZtR1hTSFlJclBkeWpFcmRCTWVmNW1JcFdtSk1LQWRRX0xzT1ZXb05jM2ZtbExoRDhhUQ?oc=5",
+      "date": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUU5BdFY3bGZGNFlwcE03SU1LMjFkMUtwUEJTNUU5Qjd1MWpxRkdpZloyZEh6eUk4Y2ZYUHJkYVBMeDhicnVtS0F4VXlWNnRZWmFuX1hkR0FsMElwOWVXRmZjU0RJanJPdmR0eUU2enlVRVlMbWNDR0JKZzYtT1FzSjlKeUNEc0RhbFFieFNTYi1kbzlpdEFHdWlB?oc=5",
       "tokens": []
     },
     "gojiberry": {
       "name": "Gojiberry",
       "round": "Seed",
       "amount": "$4M",
-      "date": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcHhWQlB2VVBjSVNaeGNEMW9LX2RLWTBtajM0M2hkcHk3OWRLWGVkQTRleVZlckpiS1Y2VERudWg2LUozdWlkTHloaWJCRWpqeDJFM3lvQWVCajhueUJndmN5WUVFMktITXpHWm5aR3RfVlNjY013X0tLRzM1OThEVUhZekI2YVVJV29mQXRaSC1kVHBHNWllSVR4QkplMkFzRVJUaVdNdEswUWMxcExzbFFNaGZXYUhF?oc=5",
+      "date": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xa2l4RG5ITmJRcDUxNkl0dWxQbzFmbXNXZWpqRnZPS0JYbVN2bHQ0TXdldXVJYjhCMTVsV3A3X01mTkQzdFk4aFlVdVBmazVmaklWb1kwTTN0b0hJeFh0cWhHZXlOUmVTWGxjUFJ3?oc=5",
       "tokens": []
     },
     "astrocade": {
@@ -31800,9 +31941,10 @@
     "curium": {
       "name": "Curium",
       "amount": "$9M",
-      "date": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBQaFV5VWxqU2kySGpJWDBYOENOdU5wTVpkSUUxSVFCZGs2NWt2bzFoWFhid25XOFRIYmozQnc1UG9WTEdvUlF1TGdQc0IwU1I1TzlMejV4dTcwZFVMNXRLMXhYVDZHX29qR29nSnBsMnM0dFot?oc=5",
-      "tokens": []
+      "date": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB5Vk5FRUFHdFBMb3pUcmZScGpQZkZueDBKOU9XS3ZDQy1PX05Za3Qxc1JYVjI3V3B3LWRqNmlQbmFYZGd2?oc=5",
+      "tokens": [],
+      "round": "Seed"
     },
     "to aws, aged 25": {
       "name": "to AWS, aged 25",
@@ -31859,10 +32001,11 @@
       "name": "Hercules",
       "amount": "$41M",
       "date": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVlMtTUladGZzbzAwQU4tZmZ4X3ktX2ZhZGloYnBKejRMa3E1WkpiOXJnYVp5bFkyWFZ0Y0VYTVBNWWs0eF9IZEFEcGl0WkVkcTBXaEdFVW4xTzJ0OVdzTWlhd0pETldBS0dtRnFpWENMU3dESldqVzF2YUVmeWpGaGotbUl6NjJkbUVXRVhUSmU?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPS1FVOEhqTVdrM0xxTDlOMThwZEVxX2RQRmdPVFdxMmxLSW0wQzF2TFV3ejZNNUJOUHlNZTZjVlN0bVg2SzFrcnBOaU9RUm1GQWpXN25SeWJ2ZmZ3eklnTmtiSXYyWXkzMlFBNDRwQ250MEFkY1RLQzlURlozbkQzN2VPdVZnSDU1NmJlNUZSSFlBcFZTUEpuX25aZVJ1Wl9hR0NGUm0yQlV5NjhmczlGRzJKV0s5MmM?oc=5",
       "tokens": [
         "hercules"
-      ]
+      ],
+      "round": "Series A"
     },
     "seattle startup": {
       "name": "Seattle startup",
@@ -31883,6 +32026,54 @@
       "amount": "$10.5M",
       "date": "2026-12-09",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTzgxN0pYQUprTGFubUphZmZEYWNFNEFDa21vcE9rMmRFb2FpanBOMkZYLWxCTVRMeXlpenNncmp1Qlo5VjhZcjJQMHotX1BMVXJNc0hLUFpEWlo0OXlOSEdJeERLQmlNVjI2MmhyZkdEeXZ2SjZJSHh1TDV0NzRrR0VOMUo?oc=5",
+      "tokens": []
+    },
+    "runlayer": {
+      "name": "Runlayer",
+      "round": "Series B",
+      "amount": "$90M",
+      "date": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOblF4S1pFVDZOZ0FxN0lWRXNuUU5wLTVUOVhEaUZZNGxZSmlXc3had2VSVmpieERLdTNTb0w1aEU0cHB1XzYwMnRDVFZmM2lJMkJUNHVtcXZzNy1Hc0FhalZtYVpkZDRsbktpV255QlhDYjNtcEw5ZlBEM2NUaEp3TTZMMFBQWkNZSVRRMU9UY04wb01N?oc=5",
+      "tokens": []
+    },
+    "ascertain": {
+      "name": "Ascertain",
+      "amount": "$24M",
+      "date": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbk5FY3BUSzNsMDJLZFhOVnk1SFJRa1N5azVTaXV2U1V5cmRySUpKeWV4ZVdBQURCMHhkZlFSa1VXYXJwQTQzNy1Fb21pbVBWUlVJT3NIYm9hX2p5UFVib3FzX3I2TmxqVVQ5VG1WYnZWTkt0X0tzajlHZWMyZkZ2MmNId3pENzI4ZkVHTTNiYzVJN09YUkE?oc=5",
+      "tokens": [
+        "ascertain"
+      ]
+    },
+    "rive": {
+      "name": "Rive",
+      "amount": "$12.5M",
+      "date": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVEFtckxoWW5TQ0xtcHFMelc5UWdTdjg1S0p1TWdoV3JnTHB2MlBWOVR5N2VTN1BqZ0V4aGNkUE9nV01kN0xlRlVXLThiUTlFamRvVkgxa2hIbG5oeFltQkh4S05mQ2JNRnBhTFZfclBEcXUxbVU4S1hfZnBVUGl2SnRDNzlMajFKRnVxUXl3aVRiODI5c2c3QWNB?oc=5",
+      "tokens": []
+    },
+    "rematiq": {
+      "name": "REMATIQ",
+      "round": "Series A",
+      "amount": "$23M",
+      "date": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbFp2d294MU9kVkNaNTQ5a0hvcU1KR1NST1o3cUhudktJSk1zdzNMejAzX190c3hqWFJITm44aEFJZm1jZk1UWThJaV9pek9pM3NmVmNuRXRrcDdKTDc3WnJpalBVNXpvYXNEU1dhaXFNYUktdUxJWlJONW5TTktvOEZKUVlESG13WEZOQXhNM1RFTTY2VUE?oc=5",
+      "tokens": []
+    },
+    "oolka": {
+      "name": "Oolka",
+      "round": "Series B",
+      "amount": "$45M",
+      "date": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzJtQVd0aEFOcndWN0x5a3Zaa3VjdGpXVVROdkU2bzE4bG9tRUFhQVFEMlNHWm92NDdBRkRLbjVCQWU1MHB5RTU3WG9kY0lUMUdJbmhhOVp1WmZqd004VFIwc0paQ0tvbTBLdlQ1SF9kZmZFa2t1c25mOTRGUUVEVkZNd0dwM0VMeUxTTzJyX3h4ZE5WV2dSWF83enotNFd4c0RMZmpDMWRsREdsUWdZRUJaQjYwT1B3?oc=5",
+      "tokens": []
+    },
+    "conduct": {
+      "name": "Conduct",
+      "round": "Series B",
+      "amount": "$100M",
+      "date": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWkxTUVlnS25RbU83dVI3RUwyQWVMLTZuRlJkTTYxVVZmRE4xcWFsSy1IRTAzSFNFWkp2Q3cxUWZGdnRTVDV2TlRJYjU4bndTcXYwRTJNYkFPTTgteV9LWHNCbnVoRGFWb2hVOW1UWTN4WFpWOVBmMmxVWXVPQm44Y3RVVGZBa01XM2c?oc=5",
       "tokens": []
     }
   },
@@ -36292,14 +36483,14 @@
     "burger index": {
       "name": "Burger Index",
       "round": "Seed",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "funding digest",
       "tokens": []
     },
     "gojiberry": {
       "name": "Gojiberry",
       "round": "Seed",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "funding digest",
       "tokens": []
     },
@@ -36401,6 +36592,48 @@
       "name": "EarthEn",
       "round": "Seed",
       "date": "2026-12-09",
+      "source": "funding digest",
+      "tokens": []
+    },
+    "runlayer": {
+      "name": "Runlayer",
+      "round": "Series B",
+      "date": "2026-12-10",
+      "source": "funding digest",
+      "tokens": []
+    },
+    "hercules": {
+      "name": "Hercules",
+      "round": "Series A",
+      "date": "2026-12-10",
+      "source": "funding digest",
+      "tokens": []
+    },
+    "curium": {
+      "name": "Curium",
+      "round": "Seed",
+      "date": "2026-12-10",
+      "source": "funding digest",
+      "tokens": []
+    },
+    "rematiq": {
+      "name": "REMATIQ",
+      "round": "Series A",
+      "date": "2026-12-10",
+      "source": "funding digest",
+      "tokens": []
+    },
+    "oolka": {
+      "name": "Oolka",
+      "round": "Series B",
+      "date": "2026-12-10",
+      "source": "funding digest",
+      "tokens": []
+    },
+    "conduct": {
+      "name": "Conduct",
+      "round": "Series B",
+      "date": "2026-12-10",
       "source": "funding digest",
       "tokens": []
     }
