@@ -1697,7 +1697,11 @@
     "wellthy",
     "projectomega",
     "fccincinnati",
-    "morph"
+    "morph",
+    "syllo",
+    "hut8",
+    "doordashusa",
+    "duettoresearch"
   ],
   "lever": [
     "rise",
@@ -2217,7 +2221,11 @@
     "odin-dynamics",
     "advocate",
     "leantaas",
-    "novir"
+    "novir",
+    "goodeggs",
+    "torchdental",
+    "vivrelle",
+    "ranger"
   ],
   "ashby": [
     "taktile",
@@ -4175,7 +4183,10 @@
     "sokin",
     "nace.ai",
     "frontier-health",
-    "litellm"
+    "litellm",
+    "guild",
+    "squadhealth",
+    "conduitintelligence"
   ],
   "checked": [
     "alloy",
@@ -6722,7 +6733,28 @@
     "plutas.ai",
     "sablefell",
     "fonder",
-    "sun-care brand summer universe"
+    "sun-care brand summer universe",
+    "mani",
+    "strada",
+    "torch dental",
+    "jotpsych",
+    "mercury",
+    "phantom",
+    "vivrelle",
+    "bibliocommons",
+    "collective intelligence project",
+    "nscale",
+    "artisan (ai agents)",
+    "pulley",
+    "featherless ai",
+    "yuzu",
+    "ranger ai",
+    "neon",
+    "tacit labs",
+    "perfect commerce",
+    "zed",
+    "each::labs",
+    "bangladesh-born founder\u2019s ai health startup"
   ],
   "workable": [
     "oxford-quantum-circuits-8",
@@ -7054,7 +7086,8 @@
     "AbbVie",
     "TheWonderfulCompany",
     "HitachiSolutions",
-    "Tidepool"
+    "Tidepool",
+    "DeliveryHero"
   ],
   "rippling": [
     "overland-ai",
@@ -7441,7 +7474,7 @@
     "gabi": 120,
     "patreon": 3000,
     "jyve": 600,
-    "funnel": 120,
+    "funnel": 600,
     "juvo": 120,
     "artera": 120,
     "well health": 5,
@@ -7705,7 +7738,7 @@
     "acorns": 600,
     "frank & oak": 600,
     "static media": 25,
-    "flip": 600,
+    "flip": 120,
     "nativo": 120,
     "merit beauty": 120,
     "marfeel": 120,
@@ -7827,7 +7860,7 @@
     "lottie": 120,
     "scarlet": 120,
     "flagstone": 600,
-    "robco": 120,
+    "robco": 25,
     "pqshield": 120,
     "anomali": 600,
     "traba": 600,
@@ -8398,7 +8431,7 @@
     "finn": 600,
     "sennder": 3000,
     "rvvup": 25,
-    "holidu": 25,
+    "holidu": 600,
     "sanity group": 120,
     "augury": 600,
     "cymulate": 600,
@@ -8425,7 +8458,7 @@
     "cookunity": 600,
     "focal systems": 120,
     "garden": 120,
-    "tandem": 25,
+    "tandem": 600,
     "swap": 120,
     "reserv": 600,
     "chatchamp": 25,
@@ -8702,17 +8735,17 @@
     "nectar social": 120,
     "b-stock solutions": 600,
     "praxispro ai": 25,
-    "basecamp research": 120,
+    "basecamp research": 25,
     "madison reed": 600,
     "mode analytics": 600,
     "kurtosys": 120,
-    "zero hash": 120,
+    "zero hash": 600,
     "revolut": 15000,
     "gocardless": 600,
     "roofstock": 600,
     "astra": 25,
     "personetics": 600,
-    "nala": 25,
+    "nala": 600,
     "here technologies": 120,
     "ascend": 120,
     "trueml": 120,
@@ -8722,7 +8755,7 @@
     "stripe": 15000,
     "intuit": 15000,
     "look who\u2019s charging": 5,
-    "adyen": 15000,
+    "adyen": 3000,
     "unleash live": 25,
     "acretrader": 25,
     "placements.io": 120,
@@ -8770,7 +8803,7 @@
     "skinny dipped almonds": 25,
     "the farmer's dog": 600,
     "poppi": 600,
-    "whoop": 3000,
+    "whoop": 600,
     "beekeeper's naturals": 120,
     "homebase": 3000,
     "lucidum": 25,
@@ -9049,7 +9082,7 @@
     "alivecor": 120,
     "nutanix": 15000,
     "notabene": 120,
-    "whatfix": 600,
+    "whatfix": 3000,
     "prosper marketplace": 600,
     "canary technologies": 600,
     "doceree": 600,
@@ -9213,7 +9246,7 @@
     "stenon": 25,
     "aviso": 600,
     "lumos": 120,
-    "nearpod": 600,
+    "nearpod": 120,
     "bold penguin": 600,
     "central ohio transit authority": 600,
     "hyland": 3000,
@@ -9319,7 +9352,7 @@
     "general motors ventures": 25,
     "magellan midstream partners l p": 600,
     "cvshealth": 15000,
-    "opal": 120,
+    "opal": 25,
     "cassidy": 25,
     "kapital": 600,
     "outlier": 120,
@@ -9340,7 +9373,7 @@
     "railway": 15000,
     "lilt": 600,
     "matillion": 600,
-    "hyperbolic": 25,
+    "hyperbolic": 120,
     "carepatron": 25,
     "cyble": 600,
     "multitudes": 5,
@@ -9614,7 +9647,7 @@
     "clubbi": 120,
     "lyra growth partners": 5,
     "altruist": 600,
-    "long wall": 25,
+    "long wall": 120,
     "aerones": 600,
     "knoxville utilities board": 600,
     "vay": 120,
@@ -9830,7 +9863,7 @@
     "upgrade": 3000,
     "coreweave": 3000,
     "anaplan": 3000,
-    "deel": 15000,
+    "deel": 3000,
     "silk": 600,
     "avantis team": 25,
     "nimble": 120,
@@ -9902,7 +9935,7 @@
     "fama": 120,
     "j.p. morgan": 15000,
     "union pacific railroad": 15000,
-    "astro mechanica": 25,
+    "astro mechanica": 5,
     "dispel": 120,
     "skydio": 600,
     "ironscales": 120,
@@ -10166,7 +10199,7 @@
     "stable": 25,
     "green-got": 600,
     "phytoform labs": 25,
-    "amini": 25,
+    "amini": 120,
     "brineworks": 25,
     "paebbl": 120,
     "patch": 120,
@@ -10250,7 +10283,7 @@
     "naadam": 120,
     "levi's": 600,
     "gid": 600,
-    "invesco": 15000,
+    "invesco": 3000,
     "international monetary fund": 15000,
     "drchrono": 120,
     "paytm": 15000,
@@ -10269,7 +10302,7 @@
     "midi": 600,
     "flytehealth": 120,
     "25madison": 120,
-    "canopy": 25,
+    "canopy": 600,
     "basalt health": 5,
     "biorce": 25,
     "grupo ageas portugal": 3000,
@@ -10745,7 +10778,7 @@
     "st. francis regional medical center": 600,
     "rahr corporation": 120,
     "rahrbsg": 120,
-    "imagine": 3000,
+    "imagine": 600,
     "amerisourcebergen": 15000,
     "mwi veterinary supply": 3000,
     "becker arena products": 25,
@@ -11171,7 +11204,7 @@
     "applied compute": 5,
     "noon home": 25,
     "urjanet": 600,
-    "dispatch": 25,
+    "dispatch": 600,
     "csa ocean sciences": 120,
     "ocean wise": 120,
     "wwt (wildfowl & wetlands trust)": 600,
@@ -11579,7 +11612,7 @@
     "highnote": 120,
     "first due": 600,
     "lastwall networks, inc.": 25,
-    "preply": 600,
+    "preply": 15000,
     "stellantis": 15000,
     "doma": 120,
     "verana health": 120,
@@ -11648,7 +11681,7 @@
     "cyvl": 25,
     "mesh": 120,
     "peanut": 25,
-    "cx2": 25,
+    "cx2": 120,
     "glassflow.dev": 5,
     "teya": 3000,
     "justanswer": 600,
@@ -13436,7 +13469,7 @@
     "easysend": 120,
     "vijil": 25,
     "duplocloud": 120,
-    "roller": 120,
+    "roller": 600,
     "camunda": 600,
     "instalily ai": 120,
     "survata": 120,
@@ -13560,7 +13593,7 @@
     "uplight": 600,
     "haply": 25,
     "terra": 25,
-    "odyssey": 120,
+    "odyssey": 25,
     "carnegie learning": 600,
     "scientific learning corporation": 600,
     "college board": 15000,
@@ -14840,7 +14873,7 @@
     "goodhabitz": 600,
     "ict group": 3000,
     "onefit": 120,
-    "tessera labs": 25,
+    "tessera labs": 120,
     "symbiotic": 25,
     "dott": 600,
     "cytovale": 120,
@@ -15736,7 +15769,7 @@
     "lyondellbasell": 15000,
     "boskalis": 15000,
     "f&m bank arena": 25,
-    "here now health": 5,
+    "here now health": 25,
     "allyant": 120,
     "arkansas state university, newport": 120,
     "optus": 120,
@@ -15775,7 +15808,7 @@
     "labhya foundation": 120,
     "wildflower schools": 25,
     "last mile health": 600,
-    "acceso": 120,
+    "acceso": 600,
     "taleemabad": 120,
     "ylabs": 120,
     "gensler": 15000,
@@ -19517,7 +19550,7 @@
     "farm credit canada": 3000,
     "whereto": 120,
     "teragen energy": 5,
-    "backpack healthcare": 120,
+    "backpack healthcare": 25,
     "ev.energy": 120,
     "myfuturenc": 25,
     "general motors": 15000,
@@ -19780,334 +19813,289 @@
     "urbana park district": 120,
     "agora world": 25,
     "labster": 120,
-    "kraka": 5
+    "kraka": 5,
+    "good eggs": 600,
+    "transfix": 120,
+    "conduit intelligence": 5,
+    "campbell global": 120,
+    "nutmeg": 600,
+    "path interactive": 3000,
+    "darwinium": 25,
+    "snappt": 120,
+    "decimal ai": 5,
+    "squad health": 5,
+    "guild.ai": 5,
+    "rivet school": 25,
+    "delivery hero": 15000,
+    "duetto": 600,
+    "odin dynamics": 5,
+    "citcon": 120,
+    "goodwill staffing & recruitment": 120,
+    "intouch insight": 120,
+    "autobound": 25,
+    "open supply hub": 25,
+    "nala earth": 5,
+    "energynest": 25,
+    "cincinnati usa regional chamber": 120,
+    "hut 8": 600,
+    "metastable capital": 25,
+    "first marine international": 25,
+    "sonic drive-in": 3000,
+    "faircraft": 25,
+    "airforestry": 25
   },
   "pending": {
-    "fuze": {
-      "name": "Fuze",
-      "domain": "fuze.cash",
-      "first_seen": "2026-10-15",
-      "tries": 12,
-      "last_try": "2026-12-18"
-    },
-    "sava": {
-      "name": "Sava",
-      "domain": "sava.legal",
-      "first_seen": "2026-10-15",
-      "tries": 11,
-      "last_try": "2026-12-18"
-    },
     "typify": {
       "name": "Typify",
       "domain": "typify.dev",
       "first_seen": "2026-10-15",
-      "tries": 9,
-      "last_try": "2026-12-18"
-    },
-    "othello": {
-      "name": "Othello",
-      "domain": "othello.ai",
-      "first_seen": "2026-10-15",
       "tries": 11,
-      "last_try": "2026-12-18"
-    },
-    "navra": {
-      "name": "Navra",
-      "domain": "navra.com",
-      "first_seen": "2026-10-15",
-      "tries": 11,
-      "last_try": "2026-12-18"
+      "last_try": "2026-12-19"
     },
     "scout": {
       "name": "Scout",
       "domain": "scoutapp.io",
       "first_seen": "2026-10-15",
-      "tries": 10,
-      "last_try": "2026-12-18"
-    },
-    "luca iq": {
-      "name": "Luca IQ",
-      "domain": "lucaiq.com",
-      "first_seen": "2026-10-15",
       "tries": 12,
-      "last_try": "2026-12-18"
+      "last_try": "2026-12-19"
     },
     "shamrock ai": {
       "name": "Shamrock AI",
       "domain": "shamrockus.ai",
       "first_seen": "2026-10-15",
-      "tries": 10,
-      "last_try": "2026-12-18"
-    },
-    "photonics simulation software startup emode photonix": {
-      "name": "Photonics Simulation Software Startup EMode Photonix",
-      "domain": "emodephotonix.com",
-      "first_seen": "2026-10-15",
-      "tries": 11,
-      "last_try": "2026-12-18"
+      "tries": 12,
+      "last_try": "2026-12-19"
     },
     "structured finance startup zaria": {
       "name": "Structured finance startup Zaria",
       "domain": "zaria.xyz",
       "first_seen": "2026-10-15",
-      "tries": 9,
-      "last_try": "2026-12-18"
+      "tries": 11,
+      "last_try": "2026-12-19"
     },
     "zenzap": {
       "name": "Zenzap",
       "domain": "zenzap.co",
       "first_seen": "2026-10-15",
-      "tries": 7,
-      "last_try": "2026-12-18"
-    },
-    "scottsdale ai startup": {
-      "name": "Scottsdale AI startup",
-      "domain": "dapta.ai",
-      "first_seen": "2026-10-15",
-      "tries": 11,
-      "last_try": "2026-12-18"
+      "tries": 9,
+      "last_try": "2026-12-19"
     },
     "wearable robot startup hurotics": {
       "name": "Wearable Robot Startup Hurotics",
       "domain": "",
       "first_seen": "2026-10-15",
-      "tries": 8,
-      "last_try": "2026-12-18"
-    },
-    "neutral-atom quantum computing startup oqt": {
-      "name": "Neutral-Atom Quantum Computing Startup OQT",
-      "domain": "",
-      "first_seen": "2026-10-15",
-      "tries": 11,
-      "last_try": "2026-12-18"
-    },
-    "intellivisa": {
-      "name": "Intellivisa",
-      "domain": "",
-      "first_seen": "2026-10-15",
-      "tries": 12,
-      "last_try": "2026-12-18"
-    },
-    "oxford ai chip startup": {
-      "name": "Oxford AI chip startup",
-      "domain": "",
-      "first_seen": "2026-10-15",
-      "tries": 11,
-      "last_try": "2026-12-18"
+      "tries": 10,
+      "last_try": "2026-12-19"
     },
     "technovatime": {
       "name": "TechNovaTime",
       "domain": "",
       "first_seen": "2026-10-15",
-      "tries": 9,
-      "last_try": "2026-12-18"
-    },
-    "gaslab": {
-      "name": "Gaslab",
-      "domain": "",
-      "first_seen": "2026-10-15",
-      "tries": 12,
-      "last_try": "2026-12-18"
-    },
-    "nexform": {
-      "name": "NEXFORM",
-      "domain": "",
-      "first_seen": "2026-10-15",
       "tries": 11,
-      "last_try": "2026-12-18"
+      "last_try": "2026-12-19"
     },
     "startup abby care": {
       "name": "Startup Abby Care",
       "domain": "",
       "first_seen": "2026-10-15",
-      "tries": 9,
-      "last_try": "2026-12-18"
+      "tries": 11,
+      "last_try": "2026-12-19"
     },
     "norwegian startup": {
       "name": "Norwegian startup",
       "domain": "",
       "first_seen": "2026-10-16",
-      "tries": 2,
-      "last_try": "2026-12-18"
+      "tries": 4,
+      "last_try": "2026-12-19"
     },
     "lithuanian startup": {
       "name": "Lithuanian startup",
       "domain": "",
       "first_seen": "2026-10-16",
-      "tries": 2,
-      "last_try": "2026-12-18"
+      "tries": 4,
+      "last_try": "2026-12-19"
     },
     "addis ababa e-mobility startup dodai": {
       "name": "Addis Ababa e-mobility startup Dodai",
       "domain": "",
       "first_seen": "2026-10-16",
-      "tries": 7,
-      "last_try": "2026-12-18"
+      "tries": 9,
+      "last_try": "2026-12-19"
     },
     "ev battery-swap startup pit in": {
       "name": "EV battery-swap startup PIT IN",
       "domain": "",
       "first_seen": "2026-10-16",
-      "tries": 3,
-      "last_try": "2026-12-18"
+      "tries": 5,
+      "last_try": "2026-12-19"
     },
     "tokenized-asset settlement startup multiliquid": {
       "name": "Tokenized-asset settlement startup Multiliquid",
       "domain": "",
       "first_seen": "2026-10-16",
-      "tries": 2,
-      "last_try": "2026-12-18"
+      "tries": 4,
+      "last_try": "2026-12-19"
     },
     "ai agent startup rapidcanvas": {
       "name": "AI agent startup RapidCanvas",
       "domain": "",
       "first_seen": "2026-10-16",
-      "tries": 7,
-      "last_try": "2026-12-18"
+      "tries": 9,
+      "last_try": "2026-12-19"
     },
     "ai cloud modal": {
       "name": "AI cloud Modal",
       "domain": "",
       "first_seen": "2026-10-16",
-      "tries": 3,
-      "last_try": "2026-12-18"
+      "tries": 5,
+      "last_try": "2026-12-19"
     },
     "aisa": {
       "name": "AIsa",
       "domain": "",
       "first_seen": "2026-10-16",
-      "tries": 3,
-      "last_try": "2026-12-18"
+      "tries": 5,
+      "last_try": "2026-12-19"
     },
     "emode photonix": {
       "name": "EMode Photonix",
       "domain": "",
       "first_seen": "2026-10-16",
-      "tries": 3,
-      "last_try": "2026-12-18"
+      "tries": 5,
+      "last_try": "2026-12-19"
     },
     "metabolize": {
       "name": "Metabolize",
       "domain": "",
       "first_seen": "2026-10-16",
-      "tries": 2,
-      "last_try": "2026-12-18"
+      "tries": 4,
+      "last_try": "2026-12-19"
     },
     "molagri": {
       "name": "Molagri",
       "domain": "",
       "first_seen": "2026-10-16",
-      "tries": 2,
-      "last_try": "2026-12-18"
+      "tries": 4,
+      "last_try": "2026-12-19"
     },
     "seattle radar tech startup kapta space": {
       "name": "Seattle radar tech startup Kapta Space",
       "domain": "",
       "first_seen": "2026-10-16",
-      "tries": 2,
-      "last_try": "2026-12-18"
+      "tries": 4,
+      "last_try": "2026-12-19"
     },
     "minicor": {
       "name": "Minicor",
       "domain": "",
       "first_seen": "2026-10-17",
-      "tries": 2,
-      "last_try": "2026-12-18"
+      "tries": 4,
+      "last_try": "2026-12-19"
     },
     "mixroom": {
       "name": "Mixroom",
       "domain": "",
       "first_seen": "2026-10-17",
-      "tries": 2,
-      "last_try": "2026-12-18"
+      "tries": 4,
+      "last_try": "2026-12-19"
     },
     "hydrogen valve startup vazen": {
       "name": "Hydrogen valve startup Vazen",
       "domain": "",
       "first_seen": "2026-10-17",
-      "tries": 2,
-      "last_try": "2026-12-18"
+      "tries": 4,
+      "last_try": "2026-12-19"
     },
     "vitonnix": {
       "name": "Vitonnix",
       "domain": "",
       "first_seen": "2026-10-17",
-      "tries": 2,
-      "last_try": "2026-12-18"
+      "tries": 4,
+      "last_try": "2026-12-19"
     },
     "exclusive / openrouter challenger": {
       "name": "Exclusive / OpenRouter challenger",
       "domain": "",
       "first_seen": "2026-10-17",
-      "tries": 2,
-      "last_try": "2026-12-18"
+      "tries": 4,
+      "last_try": "2026-12-19"
     },
     "rapidcanvas": {
       "name": "RapidCanvas",
       "domain": "",
       "first_seen": "2026-10-17",
-      "tries": 2,
-      "last_try": "2026-12-18"
+      "tries": 4,
+      "last_try": "2026-12-19"
     },
     "cardiovascular imaging ai startup corologic": {
       "name": "Cardiovascular imaging AI startup Corologic",
       "domain": "",
       "first_seen": "2026-10-18",
-      "tries": 1
+      "tries": 3,
+      "last_try": "2026-12-19"
     },
     "ai startup aisa": {
       "name": "AI startup AIsa",
       "domain": "",
       "first_seen": "2026-10-18",
-      "tries": 1
+      "tries": 3,
+      "last_try": "2026-12-19"
     },
     "ai assistant startup town": {
       "name": "AI assistant startup Town",
       "domain": "",
       "first_seen": "2026-10-19",
-      "tries": 1
+      "tries": 3,
+      "last_try": "2026-12-19"
     },
     "ai predictive maintenance startup syncrowin": {
       "name": "AI predictive maintenance startup Syncrowin",
       "domain": "",
       "first_seen": "2026-10-19",
-      "tries": 1
+      "tries": 3,
+      "last_try": "2026-12-19"
     },
     "dream labs": {
       "name": "Dream Labs",
       "domain": "",
       "first_seen": "2026-10-19",
-      "tries": 1
+      "tries": 2,
+      "last_try": "2026-12-19"
     },
     "biotech startup aureka": {
       "name": "Biotech Startup Aureka",
       "domain": "",
       "first_seen": "2026-10-19",
-      "tries": 1
+      "tries": 2,
+      "last_try": "2026-12-19"
     },
     "symbe": {
       "name": "Symbe",
       "domain": "",
       "first_seen": "2026-10-19",
-      "tries": 1
+      "tries": 2,
+      "last_try": "2026-12-19"
     },
     "ai chip startup tenstorrent": {
       "name": "AI chip startup Tenstorrent",
       "domain": "",
       "first_seen": "2026-10-19",
-      "tries": 1
+      "tries": 3,
+      "last_try": "2026-12-19"
     },
     "syncrowin": {
       "name": "Syncrowin",
       "domain": "",
       "first_seen": "2026-10-19",
-      "tries": 1
+      "tries": 2,
+      "last_try": "2026-12-19"
     },
     "banaraswala": {
       "name": "Banaraswala",
       "domain": "",
       "first_seen": "2026-10-19",
-      "tries": 1
+      "tries": 3,
+      "last_try": "2026-12-19"
     },
     "pitch deck: ai recruiting startup jooba": {
       "name": "Pitch deck: AI recruiting startup Jooba",
@@ -20131,7 +20119,8 @@
       "name": "Databuddy Analytics",
       "domain": "",
       "first_seen": "2026-10-20",
-      "tries": 1
+      "tries": 2,
+      "last_try": "2026-12-19"
     },
     "robot foundation model startup dream labs": {
       "name": "Robot Foundation Model Startup Dream Labs",
@@ -20155,7 +20144,8 @@
       "name": "Asymptote Labs",
       "domain": "",
       "first_seen": "2026-10-20",
-      "tries": 1
+      "tries": 2,
+      "last_try": "2026-12-19"
     },
     "multiliquid\u2019s seed round led by polychain": {
       "name": "Multiliquid\u2019s Seed Round Led by Polychain",
@@ -20167,7 +20157,8 @@
       "name": "CapQuest",
       "domain": "",
       "first_seen": "2026-10-20",
-      "tries": 1
+      "tries": 2,
+      "last_try": "2026-12-19"
     },
     "tenstorrent": {
       "name": "Tenstorrent",
@@ -20185,7 +20176,8 @@
       "name": "Exclusive | Bison Ventures",
       "domain": "",
       "first_seen": "2026-10-20",
-      "tries": 1
+      "tries": 2,
+      "last_try": "2026-12-19"
     },
     "slingshot ai (ash)": {
       "name": "Slingshot AI (Ash)",
@@ -24649,6 +24641,78 @@
       "name": "Sun-care brand Summer Universe",
       "domain": "",
       "first_seen": "2026-12-18",
+      "tries": 1
+    },
+    "mani": {
+      "name": "MANI",
+      "domain": "",
+      "first_seen": "2026-12-19",
+      "tries": 1
+    },
+    "strada": {
+      "name": "Strada",
+      "domain": "stradasys.com",
+      "first_seen": "2026-12-19",
+      "tries": 1
+    },
+    "jotpsych": {
+      "name": "JotPsych",
+      "domain": "jotpsych.com",
+      "first_seen": "2026-12-19",
+      "tries": 1
+    },
+    "bibliocommons": {
+      "name": "BiblioCommons",
+      "domain": "bibliocommons.com",
+      "first_seen": "2026-12-19",
+      "tries": 1
+    },
+    "nscale": {
+      "name": "Nscale",
+      "domain": "",
+      "first_seen": "2026-12-19",
+      "tries": 1
+    },
+    "pulley": {
+      "name": "Pulley",
+      "domain": "pulley.com",
+      "first_seen": "2026-12-19",
+      "tries": 1
+    },
+    "featherless ai": {
+      "name": "Featherless AI",
+      "domain": "featherless.ai",
+      "first_seen": "2026-12-19",
+      "tries": 1
+    },
+    "yuzu": {
+      "name": "Yuzu",
+      "domain": "",
+      "first_seen": "2026-12-19",
+      "tries": 1
+    },
+    "perfect commerce": {
+      "name": "Perfect Commerce",
+      "domain": "",
+      "first_seen": "2026-12-19",
+      "tries": 1
+    },
+    "zed": {
+      "name": "Zed",
+      "domain": "zed.dev",
+      "first_seen": "2026-12-19",
+      "tries": 1
+    },
+    "each::labs": {
+      "name": "each::labs",
+      "domain": "eachlabs.ai",
+      "first_seen": "2026-12-19",
+      "tries": 1
+    },
+    "bangladesh-born founder\u2019s ai health startup": {
+      "name": "Bangladesh-Born Founder\u2019s AI Health Startup",
+      "domain": "ellipsishealth.com",
+      "first_seen": "2026-12-19",
       "tries": 1
     }
   },
@@ -33173,6 +33237,13 @@
       "round": "Seed",
       "date": "2026-12-18",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSGk1NVFFVGdnM1h2eXh0WXhTVElQb3ZKQUtWRUdFaFRFR0xVVGc2d2tOUFJzcE1mdlpTenN2Q3NlMzBPVmlaX3FheFptQURGSWpjclBZeE53RGJIcFpKQ2YzcWQ4b0FIcEFZR01hRHVuU1BrcUFLVVJTUkpzYVhncGdBZ1hDS3VCa3JacTVfZHVRYUp0MFh1ZG1RRQ?oc=5",
+      "tokens": []
+    },
+    "bangladesh-born founder\u2019s ai health startup": {
+      "name": "Bangladesh-Born Founder\u2019s AI Health Startup",
+      "amount": "$70M",
+      "date": "2026-12-19",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NTUxfSWJiclpfT3VLVi1zdHU5M252LWNFODlWWW5EQXdOQkxBOU82NGJEbzhFQTVVNXZtWVlBbDJyYUxSSzljLWpmNXhwNWtwb2s3elRoZElHVFp4MndkbW9ycEF5YlMyb2Exd3BB?oc=5",
       "tokens": []
     }
   },
