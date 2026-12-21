@@ -1705,7 +1705,10 @@
     "nascompany",
     "invisible",
     "peregrine",
-    "sterling"
+    "sterling",
+    "archerlewisservicesllc",
+    "concertai",
+    "opendate"
   ],
   "lever": [
     "rise",
@@ -4193,7 +4196,10 @@
     "conduitintelligence",
     "breeze",
     "defenseunicorns",
-    "hyperbound"
+    "hyperbound",
+    "montecarlo.ai",
+    "deepl",
+    "fonio"
   ],
   "checked": [
     "alloy",
@@ -6771,7 +6777,19 @@
     "peregrine",
     "mito ai",
     "yarn",
-    "sterling"
+    "sterling",
+    "alex",
+    "orchard",
+    "osmo",
+    "advance",
+    "barnwell bio",
+    "clickhouse",
+    "juno",
+    "earendil",
+    "colombia's motai",
+    "desert ant labs",
+    "fonio: austrian ai startup",
+    "dalpha"
   ],
   "workable": [
     "oxford-quantum-circuits-8",
@@ -7104,7 +7122,8 @@
     "TheWonderfulCompany",
     "HitachiSolutions",
     "Tidepool",
-    "DeliveryHero"
+    "DeliveryHero",
+    "ReportersCommitteeForFreedomOfThePress"
   ],
   "rippling": [
     "overland-ai",
@@ -7499,7 +7518,7 @@
     "wag": 120,
     "fi": 600,
     "piccollage": 120,
-    "intercom": 3000,
+    "intercom": 600,
     "upside": 600,
     "cleargov": 600,
     "shoptalk": 600,
@@ -7904,7 +7923,7 @@
     "grocery tv": 120,
     "the helper bees": 600,
     "fetch package": 600,
-    "mach industries": 120,
+    "mach industries": 600,
     "rhino": 600,
     "komodo health": 600,
     "delos": 25,
@@ -7930,7 +7949,7 @@
     "c8 health": 25,
     "navina": 600,
     "evinced": 120,
-    "trigo": 3000,
+    "trigo": 120,
     "zenity": 120,
     "tabit": 120,
     "dot compliance": 600,
@@ -8247,7 +8266,7 @@
     "genedit": 120,
     "cherry": 600,
     "flexport": 3000,
-    "primer": 25,
+    "primer": 600,
     "human interest": 600,
     "hallow": 600,
     "wander": 600,
@@ -8448,7 +8467,7 @@
     "finn": 600,
     "sennder": 3000,
     "rvvup": 25,
-    "holidu": 25,
+    "holidu": 600,
     "sanity group": 120,
     "augury": 600,
     "cymulate": 600,
@@ -8593,7 +8612,7 @@
     "taboola": 3000,
     "fiverr": 600,
     "aquant": 120,
-    "skai": 600,
+    "skai": 5,
     "podimo": 600,
     "embankment": 25,
     "factbird": 120,
@@ -8762,7 +8781,7 @@
     "roofstock": 600,
     "astra": 25,
     "personetics": 600,
-    "nala": 600,
+    "nala": 25,
     "here technologies": 120,
     "ascend": 120,
     "trueml": 120,
@@ -8834,7 +8853,7 @@
     "orchestra": 5,
     "kiwico": 120,
     "the mom project": 600,
-    "lovable": 600,
+    "lovable": 3000,
     "obsidian security": 600,
     "heap": 120,
     "hover": 600,
@@ -9386,7 +9405,7 @@
     "vega ventures": 5,
     "cyberhaven": 600,
     "platform9": 120,
-    "monte carlo": 600,
+    "monte carlo": 120,
     "railway": 15000,
     "lilt": 600,
     "matillion": 600,
@@ -9929,7 +9948,7 @@
     "quashed": 5,
     "wellumio": 5,
     "ventuals": 5,
-    "disco": 25,
+    "disco": 600,
     "1password": 3000,
     "mavenir": 3000,
     "flueid software corporation": 25,
@@ -10551,7 +10570,7 @@
     "sequre dx": 25,
     "marigold health": 120,
     "tada": 120,
-    "cloudfactory": 3000,
+    "cloudfactory": 600,
     "rainmaker": 120,
     "hydrospec": 120,
     "valor environmental": 120,
@@ -11099,7 +11118,7 @@
     "fliff": 120,
     "katana": 5,
     "greenhouse": 600,
-    "merge": 600,
+    "merge": 120,
     "bitwave": 25,
     "metacrafters": 25,
     "eisen": 5,
@@ -17319,7 +17338,7 @@
     "open mhealth": 5,
     "open media foundation": 25,
     "free law project": 25,
-    "oklo": 120,
+    "oklo": 600,
     "affirm software group": 25,
     "dakota": 25,
     "methaplanet": 5,
@@ -17991,7 +18010,7 @@
     "neurons": 120,
     "bonfire interactive": 25,
     "newton.co": 25,
-    "climate cabinet": 25,
+    "climate cabinet": 5,
     "realwear": 120,
     "b2b pay": 5,
     "credentially": 25,
@@ -19874,299 +19893,309 @@
     "forever network": 120,
     "cyclize": 5,
     "welevel studios": 120,
-    "impulsogov": 120
+    "impulsogov": 120,
+    "bloomfilter": 25,
+    "waterkeeper alliance": 25,
+    "docsend": 25,
+    "many hopes": 25,
+    "joy education": 25,
+    "interactions": 600,
+    "the jewish education center of cleveland": 25,
+    "museum of jewish heritage": 120,
+    "momentum (formerly jwrp)": 120,
+    "mem global": 120,
+    "jewish federation of edmonton": 5,
+    "stan ai": 25,
+    "wint": 120,
+    "workmade": 5,
+    "healthifyme": 3000,
+    "rembrandt": 5,
+    "trend hunter": 120,
+    "voyis": 120,
+    "raven connected": 25,
+    "reporters committee for freedom of the press": 120,
+    "mosaic": 25,
+    "arix technologies": 25,
+    "triton one": 25,
+    "kanata research park family centre (krp family centre)": 5,
+    "ortec": 600,
+    "coforix": 25,
+    "august (prev. fractal)": 25,
+    "nomupay": 600,
+    "henson construction co.": 5,
+    "archer lewis": 120,
+    "jobs2web": 3000,
+    "conduent": 15000,
+    "pathways inc. - kentucky": 120,
+    "gama": 25,
+    "gainsystems": 120,
+    "sunflower therapeutics": 25,
+    "shekel mobility": 25,
+    "dollar general": 15000,
+    "deepl": 3000,
+    "janie": 25,
+    "eidu": 120,
+    "schema": 5
   },
   "pending": {
-    "zenzap": {
-      "name": "Zenzap",
-      "domain": "zenzap.co",
-      "first_seen": "2026-10-15",
-      "tries": 11,
-      "last_try": "2026-12-20"
-    },
-    "wearable robot startup hurotics": {
-      "name": "Wearable Robot Startup Hurotics",
-      "domain": "",
-      "first_seen": "2026-10-15",
-      "tries": 12,
-      "last_try": "2026-12-20"
-    },
     "norwegian startup": {
       "name": "Norwegian startup",
       "domain": "",
       "first_seen": "2026-10-16",
-      "tries": 6,
-      "last_try": "2026-12-20"
+      "tries": 8,
+      "last_try": "2026-12-21"
     },
     "lithuanian startup": {
       "name": "Lithuanian startup",
       "domain": "",
       "first_seen": "2026-10-16",
-      "tries": 6,
-      "last_try": "2026-12-20"
-    },
-    "addis ababa e-mobility startup dodai": {
-      "name": "Addis Ababa e-mobility startup Dodai",
-      "domain": "",
-      "first_seen": "2026-10-16",
-      "tries": 11,
-      "last_try": "2026-12-20"
+      "tries": 8,
+      "last_try": "2026-12-21"
     },
     "ev battery-swap startup pit in": {
       "name": "EV battery-swap startup PIT IN",
       "domain": "",
       "first_seen": "2026-10-16",
-      "tries": 7,
-      "last_try": "2026-12-20"
+      "tries": 9,
+      "last_try": "2026-12-21"
     },
     "tokenized-asset settlement startup multiliquid": {
       "name": "Tokenized-asset settlement startup Multiliquid",
       "domain": "",
       "first_seen": "2026-10-16",
-      "tries": 6,
-      "last_try": "2026-12-20"
-    },
-    "ai agent startup rapidcanvas": {
-      "name": "AI agent startup RapidCanvas",
-      "domain": "",
-      "first_seen": "2026-10-16",
-      "tries": 11,
-      "last_try": "2026-12-20"
+      "tries": 8,
+      "last_try": "2026-12-21"
     },
     "ai cloud modal": {
       "name": "AI cloud Modal",
       "domain": "",
       "first_seen": "2026-10-16",
-      "tries": 7,
-      "last_try": "2026-12-20"
+      "tries": 9,
+      "last_try": "2026-12-21"
     },
     "aisa": {
       "name": "AIsa",
       "domain": "",
       "first_seen": "2026-10-16",
-      "tries": 7,
-      "last_try": "2026-12-20"
+      "tries": 9,
+      "last_try": "2026-12-21"
     },
     "emode photonix": {
       "name": "EMode Photonix",
       "domain": "",
       "first_seen": "2026-10-16",
-      "tries": 7,
-      "last_try": "2026-12-20"
+      "tries": 9,
+      "last_try": "2026-12-21"
     },
     "metabolize": {
       "name": "Metabolize",
       "domain": "",
       "first_seen": "2026-10-16",
-      "tries": 6,
-      "last_try": "2026-12-20"
+      "tries": 8,
+      "last_try": "2026-12-21"
     },
     "molagri": {
       "name": "Molagri",
       "domain": "",
       "first_seen": "2026-10-16",
-      "tries": 6,
-      "last_try": "2026-12-20"
+      "tries": 8,
+      "last_try": "2026-12-21"
     },
     "seattle radar tech startup kapta space": {
       "name": "Seattle radar tech startup Kapta Space",
       "domain": "",
       "first_seen": "2026-10-16",
-      "tries": 6,
-      "last_try": "2026-12-20"
+      "tries": 8,
+      "last_try": "2026-12-21"
     },
     "minicor": {
       "name": "Minicor",
       "domain": "",
       "first_seen": "2026-10-17",
-      "tries": 6,
-      "last_try": "2026-12-20"
+      "tries": 8,
+      "last_try": "2026-12-21"
     },
     "mixroom": {
       "name": "Mixroom",
       "domain": "",
       "first_seen": "2026-10-17",
-      "tries": 6,
-      "last_try": "2026-12-20"
+      "tries": 8,
+      "last_try": "2026-12-21"
     },
     "hydrogen valve startup vazen": {
       "name": "Hydrogen valve startup Vazen",
       "domain": "",
       "first_seen": "2026-10-17",
-      "tries": 6,
-      "last_try": "2026-12-20"
+      "tries": 8,
+      "last_try": "2026-12-21"
     },
     "vitonnix": {
       "name": "Vitonnix",
       "domain": "",
       "first_seen": "2026-10-17",
-      "tries": 6,
-      "last_try": "2026-12-20"
+      "tries": 8,
+      "last_try": "2026-12-21"
     },
     "exclusive / openrouter challenger": {
       "name": "Exclusive / OpenRouter challenger",
       "domain": "",
       "first_seen": "2026-10-17",
-      "tries": 6,
-      "last_try": "2026-12-20"
+      "tries": 8,
+      "last_try": "2026-12-21"
     },
     "rapidcanvas": {
       "name": "RapidCanvas",
       "domain": "",
       "first_seen": "2026-10-17",
-      "tries": 6,
-      "last_try": "2026-12-20"
+      "tries": 8,
+      "last_try": "2026-12-21"
     },
     "cardiovascular imaging ai startup corologic": {
       "name": "Cardiovascular imaging AI startup Corologic",
       "domain": "",
       "first_seen": "2026-10-18",
-      "tries": 5,
-      "last_try": "2026-12-20"
+      "tries": 7,
+      "last_try": "2026-12-21"
     },
     "ai startup aisa": {
       "name": "AI startup AIsa",
       "domain": "",
       "first_seen": "2026-10-18",
-      "tries": 5,
-      "last_try": "2026-12-20"
+      "tries": 7,
+      "last_try": "2026-12-21"
     },
     "ai assistant startup town": {
       "name": "AI assistant startup Town",
       "domain": "",
       "first_seen": "2026-10-19",
-      "tries": 5,
-      "last_try": "2026-12-20"
+      "tries": 7,
+      "last_try": "2026-12-21"
     },
     "ai predictive maintenance startup syncrowin": {
       "name": "AI predictive maintenance startup Syncrowin",
       "domain": "",
       "first_seen": "2026-10-19",
-      "tries": 5,
-      "last_try": "2026-12-20"
+      "tries": 7,
+      "last_try": "2026-12-21"
     },
     "dream labs": {
       "name": "Dream Labs",
       "domain": "",
       "first_seen": "2026-10-19",
-      "tries": 4,
-      "last_try": "2026-12-20"
+      "tries": 6,
+      "last_try": "2026-12-21"
     },
     "biotech startup aureka": {
       "name": "Biotech Startup Aureka",
       "domain": "",
       "first_seen": "2026-10-19",
-      "tries": 4,
-      "last_try": "2026-12-20"
+      "tries": 6,
+      "last_try": "2026-12-21"
     },
     "symbe": {
       "name": "Symbe",
       "domain": "",
       "first_seen": "2026-10-19",
-      "tries": 4,
-      "last_try": "2026-12-20"
+      "tries": 6,
+      "last_try": "2026-12-21"
     },
     "ai chip startup tenstorrent": {
       "name": "AI chip startup Tenstorrent",
       "domain": "",
       "first_seen": "2026-10-19",
-      "tries": 5,
-      "last_try": "2026-12-20"
+      "tries": 7,
+      "last_try": "2026-12-21"
     },
     "syncrowin": {
       "name": "Syncrowin",
       "domain": "",
       "first_seen": "2026-10-19",
-      "tries": 4,
-      "last_try": "2026-12-20"
+      "tries": 6,
+      "last_try": "2026-12-21"
     },
     "banaraswala": {
       "name": "Banaraswala",
       "domain": "",
       "first_seen": "2026-10-19",
-      "tries": 5,
-      "last_try": "2026-12-20"
+      "tries": 7,
+      "last_try": "2026-12-21"
     },
     "pitch deck: ai recruiting startup jooba": {
       "name": "Pitch deck: AI recruiting startup Jooba",
       "domain": "",
       "first_seen": "2026-10-20",
-      "tries": 2,
-      "last_try": "2026-12-20"
+      "tries": 4,
+      "last_try": "2026-12-21"
     },
     "rv startup the happy camper": {
       "name": "RV startup The Happy Camper",
       "domain": "",
       "first_seen": "2026-10-20",
-      "tries": 2,
-      "last_try": "2026-12-20"
+      "tries": 4,
+      "last_try": "2026-12-21"
     },
     "vectorial": {
       "name": "Vectorial",
       "domain": "",
       "first_seen": "2026-10-20",
-      "tries": 1
+      "tries": 2,
+      "last_try": "2026-12-21"
     },
     "databuddy analytics": {
       "name": "Databuddy Analytics",
       "domain": "",
       "first_seen": "2026-10-20",
-      "tries": 4,
-      "last_try": "2026-12-20"
+      "tries": 6,
+      "last_try": "2026-12-21"
     },
     "robot foundation model startup dream labs": {
       "name": "Robot Foundation Model Startup Dream Labs",
       "domain": "",
       "first_seen": "2026-10-20",
-      "tries": 2,
-      "last_try": "2026-12-20"
+      "tries": 4,
+      "last_try": "2026-12-21"
     },
     "lumilab": {
       "name": "Lumilab",
       "domain": "",
       "first_seen": "2026-10-20",
-      "tries": 3,
-      "last_try": "2026-12-20"
+      "tries": 5,
+      "last_try": "2026-12-21"
     },
     "u.s.-based town": {
       "name": "U.S.-Based Town",
       "domain": "",
       "first_seen": "2026-10-20",
-      "tries": 1
+      "tries": 3,
+      "last_try": "2026-12-21"
     },
     "asymptote labs": {
       "name": "Asymptote Labs",
       "domain": "",
       "first_seen": "2026-10-20",
-      "tries": 4,
-      "last_try": "2026-12-20"
+      "tries": 6,
+      "last_try": "2026-12-21"
     },
     "multiliquid\u2019s seed round led by polychain": {
       "name": "Multiliquid\u2019s Seed Round Led by Polychain",
       "domain": "",
       "first_seen": "2026-10-20",
-      "tries": 3,
-      "last_try": "2026-12-20"
+      "tries": 5,
+      "last_try": "2026-12-21"
     },
     "capquest": {
       "name": "CapQuest",
       "domain": "",
       "first_seen": "2026-10-20",
-      "tries": 4,
-      "last_try": "2026-12-20"
-    },
-    "tenstorrent": {
-      "name": "Tenstorrent",
-      "domain": "",
-      "first_seen": "2026-10-20",
-      "tries": 1
+      "tries": 6,
+      "last_try": "2026-12-21"
     },
     "exclusive | bison ventures": {
       "name": "Exclusive | Bison Ventures",
       "domain": "",
       "first_seen": "2026-10-20",
-      "tries": 4,
-      "last_try": "2026-12-20"
+      "tries": 6,
+      "last_try": "2026-12-21"
     },
     "slingshot ai (ash)": {
       "name": "Slingshot AI (Ash)",
@@ -20214,13 +20243,15 @@
       "name": "AI infrastructure management software startup ASI hits $3B v",
       "domain": "airspace-intelligence.com",
       "first_seen": "2026-10-21",
-      "tries": 1
+      "tries": 2,
+      "last_try": "2026-12-21"
     },
     "ai startup asi reaches $3 billion valuation after raising $3": {
       "name": "AI startup ASI reaches $3 billion valuation after raising $3",
       "domain": "",
       "first_seen": "2026-10-21",
-      "tries": 1
+      "tries": 2,
+      "last_try": "2026-12-21"
     },
     "furtilo": {
       "name": "Furtilo",
@@ -20262,7 +20293,8 @@
       "name": "AuxoAI",
       "domain": "",
       "first_seen": "2026-10-21",
-      "tries": 1
+      "tries": 2,
+      "last_try": "2026-12-21"
     },
     "nvidia-backed pigment": {
       "name": "Nvidia-Backed Pigment",
@@ -24733,6 +24765,48 @@
       "domain": "yarn.so",
       "first_seen": "2026-12-20",
       "tries": 1
+    },
+    "alex": {
+      "name": "Alex",
+      "domain": "alex.ai",
+      "first_seen": "2026-12-21",
+      "tries": 1
+    },
+    "advance": {
+      "name": "Advance",
+      "domain": "advance.ai",
+      "first_seen": "2026-12-21",
+      "tries": 1
+    },
+    "barnwell bio": {
+      "name": "Barnwell Bio",
+      "domain": "barnwellbio.com",
+      "first_seen": "2026-12-21",
+      "tries": 1
+    },
+    "earendil": {
+      "name": "Earendil",
+      "domain": "earendil.com",
+      "first_seen": "2026-12-21",
+      "tries": 1
+    },
+    "colombia's motai": {
+      "name": "Colombia's Motai",
+      "domain": "motai.app",
+      "first_seen": "2026-12-21",
+      "tries": 1
+    },
+    "desert ant labs": {
+      "name": "Desert Ant Labs",
+      "domain": "desertant.com",
+      "first_seen": "2026-12-21",
+      "tries": 1
+    },
+    "dalpha": {
+      "name": "DALPHA",
+      "domain": "dalpha.so",
+      "first_seen": "2026-12-21",
+      "tries": 1
     }
   },
   "funded": {
@@ -28565,7 +28639,9 @@
       "amount": "$1.5B",
       "date": "2026-10-19",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRWtJRk9JV082OFR0U2g3VkgzQmtSSWhseWg1aFVFcWN5ZXlrUHhROWNvbXZDLS1FU1V0eFNSZUFlOEhCaHpDNmpfNUxrenNjdmhSWE5wLVpTei1OSk91TC1Gb2tNTVQ3U254NUd5YXVnNGlzc0ZxSjNFZXhYU2tQZmxDby1xeXZwMTR4Y2xfWjBmUlpXZkdZ?oc=5",
-      "tokens": []
+      "tokens": [
+        "tenstorrent"
+      ]
     },
     "mural, a startup founded by former palantir engineers": {
       "name": "Mural, a startup founded by former Palantir engineers",
@@ -32882,8 +32958,8 @@
       "name": "Rapidflare",
       "round": "Seed",
       "amount": "$5.7M",
-      "date": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZFVKWTFXMkJTMmxGTFZOQ1pkNjhJdGs0ZE5CeU5JcTMwaVJqckI0MjFrZTNvWml4bmV6SG9YcnNxWThVcTV2ZXM4dklKV3MwY0hsblQxNGxkaGNQY25OaVNvejhQSWlKRFdEQ3o1TU1wUzFFc055cHN1TWthcnJXYmgxa3BiSjZrdVhKWA?oc=5",
+      "date": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbEpUV2ozcWxGTW9qRWhwUTF4czdYX3BqS01yX01vb21SNVYwa0tXSlNQenA2a3dpbXNxc1hrRzlxWEZveGtUVVBGNXVNSWJENTJYbUp1V3A5cDdGUGVJaHdrMVBSUUtxQmhNTVQ5bmlNMkdNSWNXSGFIZFR2a3VPcGFzUC1rcE1KM1JHdlZucWFSemlFMWFsSzVXbUQ4SHZDTzBRaHRGX1NqdTJYMEtTTXZreGJRZTdQ?oc=5",
       "tokens": []
     },
     "freebuff": {
@@ -33271,11 +33347,52 @@
       "name": "Sterling",
       "round": "Seed",
       "amount": "$30M",
-      "date": "2026-12-20",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM3BGTkcyekFmSE45eUxqSThfclRDai1vNGdLalpGVllscmlUdDA4QkpSR0NFdXcwMXUxWmdpVUhiODV1QkN2TGRNU1JFS2F0YmtIcWdVaGtBZjNVRy1qeUUwWUxpdkp5SnhlU243ZmlQbElwU2phUGtwcWJmSU9vRXgyU1RvdGlqdG1QQUtuY1NIOHhtOXBYWWlJcDBPTUVwWHBHZVdHdDdEQQ?oc=5",
+      "date": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ0JEaTVLNzNBQWR0NTJEcG9XcDVzQk1kZmQ5SFJNcUhDZUpicExSNk05YzJEN1dzSFo4Z1JMV29sV196V3BBSVByT00xWUU5NUV1alBFRzRsbU5GQ3pBUXhRS2daSlE0MjNlXzRreXIwUHlDOHZuemlyS1BCX2REdDdBdw?oc=5",
       "tokens": [
         "sterling"
       ]
+    },
+    "earendil": {
+      "name": "Earendil",
+      "round": "Seed",
+      "amount": "$25M",
+      "date": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM19DZTFnUFppRW5RMDhON01veUdUS3lNOEs4dzgxblJyaFRYUm9OYy1QUmZ6al9qY1E2aXByVGNSd1R6MzF3SVUtTmhFaTdHZm9fZURQZC0yZHU0aTc3VUs1dEFOdTdMWVRiNlhKemtGb1hVUTdQVnYtZmxDQm1Bc0lPbnFrck5DOThWQXF0WUYxV1Zxd1l3bHM0eGRKUQ?oc=5",
+      "tokens": []
+    },
+    "colombia's motai": {
+      "name": "Colombia's Motai",
+      "round": "Seed",
+      "amount": "$110M",
+      "date": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeGFQWlg4N3NzMnhfa0lTR2lpX20tb0F0RVIwVmVuQUdGLVVKbTJGUXNqbVlGRXdJN2ZoNFBBa1AxX2RtWms2Z2stYmR2eWtOR1hiNFJrRnowNlVtUzVCamFta2p3QXdXZjFqX0FYS205SUtqdWVqTV9oM2swVUZNdTE5SVlqejZyWklxNjhGMGNwNTRiV0ltZ1dTWVM?oc=5",
+      "tokens": []
+    },
+    "desert ant labs": {
+      "name": "Desert Ant Labs",
+      "round": "Seed",
+      "amount": "$23M",
+      "date": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMDVrVkZsVUtRQ3E5MlVqYXZzbkpFZTlrZzVhQ3ZsWGhhVGhhZWxSUkt1bVN0WDVlMWVrZmk4YXlzdmxROG5WTFNqQUk2QnljQ20xTEQzV2ROR0tzUldJeGE5SjVUalJwSG1hTElEc1ZDZWdRcVdzTnFsWEtSX1l1TXZsZkUtYm1rUDhFRzIxdTlmMGNmSENBMGlweC0zaUxpc3E4OElXZE1CcURmSEppT2RGdVNGaHl1cG1waWhZRGlraDAzODhEcS1UeFBSLS15bV96UTNORnNOSkd4TGdTUTBROXA?oc=5",
+      "tokens": []
+    },
+    "fonio: austrian ai startup": {
+      "name": "Fonio: Austrian AI Startup",
+      "amount": "$30M",
+      "date": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HNTZFZlVDVWhIODA5MEJ2b1Nfc25YbnhLTnFzNzVZbXU3Vk92dUgwalVQTVNPT2ZjeHZHWkJUeFpiQVNrTDRVTkJyOEJsOEdkWWpPdDZ4NXJNSlJGMTJxMlZ1REJHLWJYdE9RY0xWNXlROWJLcFRHYQ?oc=5",
+      "tokens": [
+        "fonio"
+      ]
+    },
+    "dalpha": {
+      "name": "DALPHA",
+      "round": "Series A",
+      "amount": "$35M",
+      "date": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBaMlhNdjlXM0IwYkRJTTZLOHlGVnU2c2dSdjkxN2JjVlhKVEpnT0VKYm5YeHRfZUtFRldEd2h4Q19uNnRHamFYOENxTmlvUDEyVDBhSnBnVGM?oc=5",
+      "tokens": []
     }
   },
   "stage": {
@@ -37943,7 +38060,7 @@
     "rapidflare": {
       "name": "Rapidflare",
       "round": "Seed",
-      "date": "2026-12-15",
+      "date": "2026-12-21",
       "source": "funding digest",
       "tokens": []
     },
@@ -38214,11 +38331,39 @@
     "sterling": {
       "name": "Sterling",
       "round": "Seed",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "source": "funding digest",
       "tokens": [
         "sterling"
       ]
+    },
+    "earendil": {
+      "name": "Earendil",
+      "round": "Seed",
+      "date": "2026-12-21",
+      "source": "funding digest",
+      "tokens": []
+    },
+    "colombia's motai": {
+      "name": "Colombia's Motai",
+      "round": "Seed",
+      "date": "2026-12-21",
+      "source": "funding digest",
+      "tokens": []
+    },
+    "desert ant labs": {
+      "name": "Desert Ant Labs",
+      "round": "Seed",
+      "date": "2026-12-21",
+      "source": "funding digest",
+      "tokens": []
+    },
+    "dalpha": {
+      "name": "DALPHA",
+      "round": "Series A",
+      "date": "2026-12-21",
+      "source": "funding digest",
+      "tokens": []
     }
   }
 }
