@@ -4229,7 +4229,12 @@
     "plaud",
     "nowadays",
     "uncovr",
-    "teleo"
+    "teleo",
+    "snyk",
+    "katana",
+    "knoetic",
+    "waniwani",
+    "meadowport"
   ],
   "checked": [
     "alloy",
@@ -6844,7 +6849,16 @@
     "pakistani-founded ai startup",
     "unmannd",
     "kleenest",
-    "founded by former tesla workers"
+    "founded by former tesla workers",
+    "assists.com",
+    "aledade",
+    "cofertility",
+    "boxed",
+    "zafran security",
+    "meadowport",
+    "crux climate",
+    "turnstile",
+    "moment"
   ],
   "workable": [
     "oxford-quantum-circuits-8",
@@ -7490,7 +7504,8 @@
     "ironsheepdog",
     "wisdems",
     "ceartas-midnightlabs",
-    "democratic-national-committee"
+    "democratic-national-committee",
+    "magrathea"
   ],
   "sizes": {
     "jumpcloud": 600,
@@ -7519,7 +7534,7 @@
     "fanduel": 3000,
     "wayve": 600,
     "payjoy": 600,
-    "deepgram": 120,
+    "deepgram": 600,
     "tia": 600,
     "zipline": 3000,
     "cutover": 120,
@@ -7752,7 +7767,7 @@
     "temporal technologies": 600,
     "read ai": 120,
     "stackblitz": 25,
-    "surf air": 120,
+    "surf air": 600,
     "beyond (formerly beyond pricing)": 120,
     "carta": 3000,
     "forge": 600,
@@ -7777,7 +7792,7 @@
     "civ robotics": 25,
     "sure": 120,
     "center for safety & change, inc.": 120,
-    "jewish community center of greater baltimore": 600,
+    "jewish community center of greater baltimore": 120,
     "ohev shalom of bucks county": 25,
     "jewish federation of cincinnati": 120,
     "maze": 120,
@@ -8013,7 +8028,7 @@
     "c8 health": 25,
     "navina": 600,
     "evinced": 120,
-    "trigo": 120,
+    "trigo": 3000,
     "zenity": 120,
     "tabit": 120,
     "dot compliance": 600,
@@ -8855,7 +8870,7 @@
     "stripe": 15000,
     "intuit": 15000,
     "look who\u2019s charging": 5,
-    "adyen": 3000,
+    "adyen": 15000,
     "unleash live": 25,
     "acretrader": 25,
     "placements.io": 120,
@@ -10035,7 +10050,7 @@
     "fama": 120,
     "j.p. morgan": 15000,
     "union pacific railroad": 15000,
-    "astro mechanica": 25,
+    "astro mechanica": 5,
     "dispel": 120,
     "skydio": 600,
     "ironscales": 120,
@@ -10653,7 +10668,7 @@
     "aeroseal": 600,
     "ampd energy": 120,
     "ember": 120,
-    "albedo": 120,
+    "albedo": 25,
     "photoroom": 600,
     "sana": 120,
     "kepler communications": 120,
@@ -10771,7 +10786,7 @@
     "qevlar ai": 25,
     "ride report": 5,
     "unnatural products": 120,
-    "critical loop": 25,
+    "critical loop": 5,
     "eko": 120,
     "pariti": 120,
     "secfi": 25,
@@ -14381,7 +14396,7 @@
     "anchor glass container": 3000,
     "turnkey": 120,
     "jump trading": 3000,
-    "bitdeer": 120,
+    "bitdeer": 600,
     "c2fo": 600,
     "falcon insurance group": 120,
     "neuron": 5,
@@ -15557,7 +15572,7 @@
     "anyfin": 120,
     "helt mechanical heating and air conditioning": 5,
     "blank metal": 25,
-    "inco": 25,
+    "inco": 5,
     "astar foundation": 25,
     "trustpilot": 3000,
     "kry": 600,
@@ -17526,7 +17541,7 @@
     "global project against hate and extremism": 5,
     "open secrets": 25,
     "democracy fund": 25,
-    "govact": 5,
+    "govact": 25,
     "american oversight": 25,
     "brickanta": 5,
     "na-kd": 600,
@@ -17558,7 +17573,7 @@
     "resource chemical": 5,
     "kelso industries": 3000,
     "altia": 120,
-    "allen control systems": 120,
+    "allen control systems": 600,
     "thread ai": 25,
     "airtame": 25,
     "convoke": 5,
@@ -20246,141 +20261,141 @@
     "monogoto": 25,
     "staple": 120,
     "rize | \u0631\u0627\u064a\u0632": 25,
-    "marlink": 3000
+    "marlink": 3000,
+    "oceanic global": 120,
+    "the jewish community relations council of ny": 25,
+    "coindcx": 600,
+    "foqus technologies inc.": 5,
+    "knoetic": 600,
+    "pecan ai": 120,
+    "mategauge": 25,
+    "maykers": 5,
+    "topdesk": 600,
+    "voiceflip": 5,
+    "spartannash": 15000,
+    "mediacom communications": 3000,
+    "nue": 120,
+    "sportsman": 120,
+    "sentar inc.": 600,
+    "silverride": 120,
+    "starboard ventures": 5,
+    "q&b foods inc": 120,
+    "fipto": 25,
+    "secret escapes": 600,
+    "greenvillesc": 600,
+    "champaign-urbana mass transit district": 120,
+    "fairlawn real estate": 120,
+    "valoron": 5,
+    "magrathea": 25,
+    "katana mrp": 120,
+    "guideflow": 25,
+    "waniwani": 25
   },
   "pending": {
-    "pitch deck: ai recruiting startup jooba": {
-      "name": "Pitch deck: AI recruiting startup Jooba",
-      "domain": "",
-      "first_seen": "2026-10-20",
-      "tries": 12,
-      "last_try": "2026-12-28"
-    },
-    "rv startup the happy camper": {
-      "name": "RV startup The Happy Camper",
-      "domain": "",
-      "first_seen": "2026-10-20",
-      "tries": 12,
-      "last_try": "2026-12-28"
-    },
     "vectorial": {
       "name": "Vectorial",
       "domain": "",
       "first_seen": "2026-10-20",
-      "tries": 10,
-      "last_try": "2026-12-28"
-    },
-    "robot foundation model startup dream labs": {
-      "name": "Robot Foundation Model Startup Dream Labs",
-      "domain": "",
-      "first_seen": "2026-10-20",
       "tries": 12,
-      "last_try": "2026-12-28"
-    },
-    "u.s.-based town": {
-      "name": "U.S.-Based Town",
-      "domain": "",
-      "first_seen": "2026-10-20",
-      "tries": 11,
-      "last_try": "2026-12-28"
+      "last_try": "2026-12-29"
     },
     "startup insurtech delegance brokerage": {
       "name": "Startup insurtech Delegance Brokerage",
       "domain": "delegancebrokerage.com",
       "first_seen": "2026-10-21",
-      "tries": 5,
-      "last_try": "2026-12-28"
+      "tries": 7,
+      "last_try": "2026-12-29"
     },
     "on-device ai startup traceweave": {
       "name": "On-Device AI Startup TraceWeave",
       "domain": "traceweave.net",
       "first_seen": "2026-10-21",
-      "tries": 5,
-      "last_try": "2026-12-28"
+      "tries": 7,
+      "last_try": "2026-12-29"
     },
     "propertyguru ex-ceo\u2019s ai health startup genie health": {
       "name": "PropertyGuru ex-CEO\u2019s AI health startup Genie Health",
       "domain": "geniehealth.care",
       "first_seen": "2026-10-21",
-      "tries": 5,
-      "last_try": "2026-12-28"
+      "tries": 7,
+      "last_try": "2026-12-29"
     },
     "xrlabs": {
       "name": "XRlabs",
       "domain": "xrlabs.ai",
       "first_seen": "2026-10-21",
-      "tries": 5,
-      "last_try": "2026-12-28"
+      "tries": 7,
+      "last_try": "2026-12-29"
     },
     "ai infrastructure management software startup asi hits $3b v": {
       "name": "AI infrastructure management software startup ASI hits $3B v",
       "domain": "airspace-intelligence.com",
       "first_seen": "2026-10-21",
-      "tries": 10,
-      "last_try": "2026-12-28"
+      "tries": 12,
+      "last_try": "2026-12-29"
     },
     "ai startup asi reaches $3 billion valuation after raising $3": {
       "name": "AI startup ASI reaches $3 billion valuation after raising $3",
       "domain": "",
       "first_seen": "2026-10-21",
-      "tries": 10,
-      "last_try": "2026-12-28"
+      "tries": 12,
+      "last_try": "2026-12-29"
     },
     "furtilo": {
       "name": "Furtilo",
       "domain": "",
       "first_seen": "2026-10-21",
-      "tries": 6,
-      "last_try": "2026-12-28"
+      "tries": 8,
+      "last_try": "2026-12-29"
     },
     "traceweave": {
       "name": "TraceWeave",
       "domain": "",
       "first_seen": "2026-10-21",
-      "tries": 5,
-      "last_try": "2026-12-28"
+      "tries": 7,
+      "last_try": "2026-12-29"
     },
     "different": {
       "name": "Different",
       "domain": "",
       "first_seen": "2026-10-21",
-      "tries": 6,
-      "last_try": "2026-12-28"
+      "tries": 8,
+      "last_try": "2026-12-29"
     },
     "genie health": {
       "name": "Genie Health",
       "domain": "",
       "first_seen": "2026-10-21",
-      "tries": 6,
-      "last_try": "2026-12-28"
+      "tries": 8,
+      "last_try": "2026-12-29"
     },
     "vinyl health": {
       "name": "Vinyl Health",
       "domain": "",
       "first_seen": "2026-10-21",
-      "tries": 5,
-      "last_try": "2026-12-28"
+      "tries": 7,
+      "last_try": "2026-12-29"
     },
     "auxoai": {
       "name": "AuxoAI",
       "domain": "",
       "first_seen": "2026-10-21",
-      "tries": 10,
-      "last_try": "2026-12-28"
+      "tries": 12,
+      "last_try": "2026-12-29"
     },
     "nvidia-backed pigment": {
       "name": "Nvidia-Backed Pigment",
       "domain": "",
       "first_seen": "2026-10-21",
-      "tries": 5,
-      "last_try": "2026-12-28"
+      "tries": 7,
+      "last_try": "2026-12-29"
     },
     "ambi": {
       "name": "Ambi",
       "domain": "ambi.ai",
       "first_seen": "2026-10-22",
-      "tries": 4,
-      "last_try": "2026-12-28"
+      "tries": 6,
+      "last_try": "2026-12-29"
     },
     "woodrow": {
       "name": "Woodrow",
@@ -20398,15 +20413,15 @@
       "name": "Formant",
       "domain": "formant.io",
       "first_seen": "2026-10-22",
-      "tries": 3,
-      "last_try": "2026-12-28"
+      "tries": 5,
+      "last_try": "2026-12-29"
     },
     "aviator": {
       "name": "Aviator",
       "domain": "aviator.co",
       "first_seen": "2026-10-22",
-      "tries": 4,
-      "last_try": "2026-12-28"
+      "tries": 6,
+      "last_try": "2026-12-29"
     },
     "uno wallet": {
       "name": "Uno Wallet",
@@ -20424,8 +20439,8 @@
       "name": "Complyance",
       "domain": "complyance.io",
       "first_seen": "2026-10-22",
-      "tries": 3,
-      "last_try": "2026-12-28"
+      "tries": 5,
+      "last_try": "2026-12-29"
     },
     "quadsci": {
       "name": "QuadSci",
@@ -20437,15 +20452,15 @@
       "name": "HiO",
       "domain": "hio.ai",
       "first_seen": "2026-10-22",
-      "tries": 3,
-      "last_try": "2026-12-28"
+      "tries": 5,
+      "last_try": "2026-12-29"
     },
     "flok health": {
       "name": "Flok Health",
       "domain": "flok.health",
       "first_seen": "2026-10-22",
-      "tries": 3,
-      "last_try": "2026-12-28"
+      "tries": 5,
+      "last_try": "2026-12-29"
     },
     "vals ai": {
       "name": "Vals AI",
@@ -20457,8 +20472,8 @@
       "name": "Keycard",
       "domain": "",
       "first_seen": "2026-10-22",
-      "tries": 2,
-      "last_try": "2026-12-28"
+      "tries": 4,
+      "last_try": "2026-12-29"
     },
     "town": {
       "name": "Town",
@@ -20470,15 +20485,15 @@
       "name": "Jack & Jill AI",
       "domain": "",
       "first_seen": "2026-10-22",
-      "tries": 2,
-      "last_try": "2026-12-28"
+      "tries": 4,
+      "last_try": "2026-12-29"
     },
     "cyber startup mave": {
       "name": "Cyber startup Mave",
       "domain": "mave.ai",
       "first_seen": "2026-10-22",
-      "tries": 3,
-      "last_try": "2026-12-28"
+      "tries": 5,
+      "last_try": "2026-12-29"
     },
     "year-old ai startup flapping airplanes": {
       "name": "Year-old AI startup Flapping Airplanes",
@@ -20490,35 +20505,36 @@
       "name": "Mave",
       "domain": "maveai.co",
       "first_seen": "2026-10-22",
-      "tries": 1
+      "tries": 3,
+      "last_try": "2026-12-29"
     },
     "ai inference infrastructure startup anybridge": {
       "name": "AI Inference Infrastructure Startup AnyBridge",
       "domain": "",
       "first_seen": "2026-10-22",
-      "tries": 5,
-      "last_try": "2026-12-28"
+      "tries": 7,
+      "last_try": "2026-12-29"
     },
     "ai video startup nationa": {
       "name": "AI Video Startup NationA",
       "domain": "nation-a.com",
       "first_seen": "2026-10-22",
-      "tries": 4,
-      "last_try": "2026-12-28"
+      "tries": 6,
+      "last_try": "2026-12-29"
     },
     "kaist professors' ai inference startup anybridge": {
       "name": "KAIST professors' AI inference startup AnyBridge",
       "domain": "",
       "first_seen": "2026-10-22",
-      "tries": 2,
-      "last_try": "2026-12-28"
+      "tries": 4,
+      "last_try": "2026-12-29"
     },
     "azoma": {
       "name": "Azoma",
       "domain": "azoma.ai",
       "first_seen": "2026-10-22",
-      "tries": 4,
-      "last_try": "2026-12-28"
+      "tries": 6,
+      "last_try": "2026-12-29"
     },
     "real estate tech startup marc": {
       "name": "Real Estate Tech Startup MARC",
@@ -20530,8 +20546,8 @@
       "name": "Atlian",
       "domain": "",
       "first_seen": "2026-10-22",
-      "tries": 4,
-      "last_try": "2026-12-28"
+      "tries": 6,
+      "last_try": "2026-12-29"
     },
     "watchtower labs": {
       "name": "Watchtower Labs",
@@ -20543,42 +20559,43 @@
       "name": "Bolivian fintech Peso",
       "domain": "",
       "first_seen": "2026-10-22",
-      "tries": 4,
-      "last_try": "2026-12-28"
+      "tries": 6,
+      "last_try": "2026-12-29"
     },
     "miami startup bob": {
       "name": "Miami startup BOB",
       "domain": "",
       "first_seen": "2026-10-22",
-      "tries": 1
+      "tries": 3,
+      "last_try": "2026-12-29"
     },
     "ai music instruction startup artmaster just": {
       "name": "AI Music Instruction Startup ArtMaster Just",
       "domain": "",
       "first_seen": "2026-10-22",
-      "tries": 5,
-      "last_try": "2026-12-28"
+      "tries": 7,
+      "last_try": "2026-12-29"
     },
     "ai research startup flapping airplanes": {
       "name": "AI research startup Flapping Airplanes",
       "domain": "",
       "first_seen": "2026-10-22",
-      "tries": 5,
-      "last_try": "2026-12-28"
+      "tries": 7,
+      "last_try": "2026-12-29"
     },
     "dallas fintech startup zippy": {
       "name": "Dallas Fintech Startup Zippy",
       "domain": "",
       "first_seen": "2026-10-22",
-      "tries": 3,
-      "last_try": "2026-12-28"
+      "tries": 5,
+      "last_try": "2026-12-29"
     },
     "investors break down how founders can raise a series a today": {
       "name": "Investors break down how founders can raise a Series A today",
       "domain": "",
       "first_seen": "2026-10-22",
-      "tries": 3,
-      "last_try": "2026-12-28"
+      "tries": 5,
+      "last_try": "2026-12-29"
     },
     "prescalar": {
       "name": "PreScalar",
@@ -20590,8 +20607,8 @@
       "name": "INVE",
       "domain": "",
       "first_seen": "2026-10-22",
-      "tries": 3,
-      "last_try": "2026-12-28"
+      "tries": 5,
+      "last_try": "2026-12-29"
     },
     "slingshot": {
       "name": "Slingshot",
@@ -20609,27 +20626,29 @@
       "name": "Optivolt",
       "domain": "",
       "first_seen": "2026-10-22",
-      "tries": 1
+      "tries": 2,
+      "last_try": "2026-12-29"
     },
     "nirva": {
       "name": "Nirva",
       "domain": "",
       "first_seen": "2026-10-22",
-      "tries": 1
+      "tries": 3,
+      "last_try": "2026-12-29"
     },
     "flapping airplanes": {
       "name": "Flapping Airplanes",
       "domain": "",
       "first_seen": "2026-10-22",
-      "tries": 3,
-      "last_try": "2026-12-28"
+      "tries": 5,
+      "last_try": "2026-12-29"
     },
     "deepseek": {
       "name": "DeepSeek",
       "domain": "",
       "first_seen": "2026-10-22",
-      "tries": 3,
-      "last_try": "2026-12-28"
+      "tries": 5,
+      "last_try": "2026-12-29"
     },
     "year-old ai lab flapping airplanes": {
       "name": "Year-old AI lab Flapping Airplanes",
@@ -24979,6 +24998,24 @@
       "name": "founded by former Tesla workers",
       "domain": "",
       "first_seen": "2026-12-28",
+      "tries": 1
+    },
+    "assists.com": {
+      "name": "Assists.com",
+      "domain": "assists.com",
+      "first_seen": "2026-12-29",
+      "tries": 1
+    },
+    "boxed": {
+      "name": "Boxed",
+      "domain": "boxed.com",
+      "first_seen": "2026-12-29",
+      "tries": 1
+    },
+    "turnstile": {
+      "name": "Turnstile",
+      "domain": "",
+      "first_seen": "2026-12-29",
       "tries": 1
     }
   },
