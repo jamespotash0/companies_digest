@@ -322,6 +322,8 @@ def main():
     # headed for the email. "partial" drops below Best matches, "no" is hidden.
     # The stable re-sort keeps the earlier tiebreaks among equal scores.
     picked, unfit, fit_error = apply_fit(picked, BEST_MATCH_MIN - 1)
+    if fit_error:
+        print(f"[fit] requirements check skipped: {fit_error}")
     picked.sort(key=lambda x: x["q"], reverse=True)
 
     # Hidden ones are marked seen too: judged once, never paid for again.
